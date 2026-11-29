@@ -1,8 +1,8 @@
 {
  "schema": "grokbot-desk/psychology/1",
- "generated_at": "Nov 28, 2026 at 6:08 PM ET",
- "generated_at_iso": "2026-11-28T18:08:02-05:00",
- "as_of": "2026-11-28T23:08:03.134236+00:00",
+ "generated_at": "Nov 29, 2026 at 11:39 AM ET",
+ "generated_at_iso": "2026-11-29T11:39:43-05:00",
+ "as_of": "2026-11-29T16:39:44.247866+00:00",
  "engine": {
   "name": "Psychology Engine",
   "version": "0.4.1",
@@ -10,30 +10,22 @@
   "mode": "research advisory only; no order interface; Tensor/the desk keep all timing authority",
   "validation": "70 shipped + 5 independent + 6 operational tests pass on this box; predictive validity NOT established"
  },
- "headline": "Stress reads high: the VIX closed at 26.8 on 2026-11-26, above the 3-month VIX (26.3), so the curve is inverted. Attention: Wikipedia page views for the desk's tracked companies are +10% over the last three days versus the three before.",
+ "headline": "Stress reads high: the VIX closed at 26.8 on 2026-11-26, above the 3-month VIX (26.3), so the curve is inverted. Attention: Wikipedia page views for the desk's tracked companies are -14% over the last three days versus the three before.",
  "dimensions": [
   {
    "key": "sentiment",
-   "observed": true,
-   "measures": {
-    "balance": -0.765766
-   },
-   "observations": 1,
-   "families": 1,
-   "coverage": "single_family",
-   "populations": [
-    {
-     "units": "balance",
-     "population": "@grok (X) stance on US index/sector ETFs, confidence-weighted daily mean of desk-logged answers",
-     "value": -0.766
-    }
-   ]
+   "observed": false,
+   "measures": null,
+   "observations": 0,
+   "families": 0,
+   "coverage": "unknown",
+   "populations": []
   },
   {
    "key": "attention",
    "observed": true,
    "measures": {
-    "article_daily_user_pageviews": 361075.3333333333
+    "article_daily_user_pageviews": 320184.0
    },
    "observations": 3,
    "families": 1,
@@ -42,7 +34,7 @@
     {
      "units": "article_daily_user_pageviews",
      "population": "English Wikipedia user page views, summed over the US-listed company articles the desk tracks (about 1,200)",
-     "value": 361075.333
+     "value": 320184.0
     }
    ]
   },
@@ -1177,6 +1169,10 @@
    [
     "2026-11-26",
     314708.0
+   ],
+   [
+    "2026-11-27",
+    301311.0
    ]
   ],
   "grok_stance": [
@@ -1199,7 +1195,7 @@
    "pattern": "attention_acceleration",
    "status": "context",
    "reason": "Latest three observations versus prior three; 50% research threshold",
-   "measure": 0.10147972195219168
+   "measure": -0.14197894232856356
   },
   {
    "pattern": "stress_persistence",
@@ -1235,7 +1231,7 @@
    "reason": null,
    "next_proxy": 24.5275,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-28T23:08:03.134236+00:00"
+   "as_of": "2026-11-29T16:39:44.247866+00:00"
   },
   {
    "source": "wikimedia_company_attention",
@@ -1243,9 +1239,9 @@
    "units": "article_daily_user_pageviews",
    "status": "research_forecast",
    "reason": null,
-   "next_proxy": 322691.25,
+   "next_proxy": 273454.5,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-28T23:08:03.134236+00:00"
+   "as_of": "2026-11-29T16:39:44.247866+00:00"
   },
   {
    "source": "cboe_vvix",
@@ -1255,7 +1251,7 @@
    "reason": null,
    "next_proxy": 112.44999999999999,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-28T23:08:03.134236+00:00"
+   "as_of": "2026-11-29T16:39:44.247866+00:00"
   },
   {
    "source": "cboe_skew",
@@ -1265,7 +1261,7 @@
    "reason": null,
    "next_proxy": 142.36,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-28T23:08:03.134236+00:00"
+   "as_of": "2026-11-29T16:39:44.247866+00:00"
   }
  ],
  "decision": {
@@ -1274,7 +1270,7 @@
   "orders_allowed": false,
   "action": "review_evidence",
   "minimum_source_families": 2,
-  "observed_source_families": 3,
+  "observed_source_families": 2,
   "predictive_validation": "not_established",
   "reason": "No calibrated trading mapping is enabled."
  },
@@ -1288,7 +1284,7 @@
   {
    "name": "Wikipedia attention (tracked companies)",
    "status": "active",
-   "detail": "daily user page views summed over the desk's tracked US companies (WIKI_LIVE); 23 days",
+   "detail": "daily user page views summed over the desk's tracked US companies (WIKI_LIVE); 24 days",
    "dimension": "attention"
   },
   {
@@ -1317,37 +1313,37 @@
   }
  ],
  "sources_active": 3,
- "evidence_rows": 9,
- "excluded_rows": 411,
+ "evidence_rows": 8,
+ "excluded_rows": 413,
  "source_health": {
   "cboe_vix": {
    "status": "ok",
-   "checked_at": "2026-11-28T23:08:03.099697+00:00",
+   "checked_at": "2026-11-29T16:39:44.155629+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vix3m": {
    "status": "ok",
-   "checked_at": "2026-11-28T23:08:03.113082+00:00",
+   "checked_at": "2026-11-29T16:39:44.196912+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vvix": {
    "status": "ok",
-   "checked_at": "2026-11-28T23:08:03.124286+00:00",
+   "checked_at": "2026-11-29T16:39:44.210681+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_skew": {
    "status": "ok",
-   "checked_at": "2026-11-28T23:08:03.131655+00:00",
+   "checked_at": "2026-11-29T16:39:44.224572+00:00",
    "detail": "80 rows from desk cache"
   },
   "wikimedia_company_attention": {
    "status": "ok",
-   "checked_at": "2026-11-28T23:08:03.132484+00:00",
-   "detail": "6 rows from desk cache"
+   "checked_at": "2026-11-29T16:39:44.244251+00:00",
+   "detail": "7 rows from desk cache"
   },
   "grok_x_stance": {
    "status": "error",
-   "checked_at": "2026-11-28T23:08:03.133282+00:00",
+   "checked_at": "2026-11-29T16:39:44.247091+00:00",
    "detail": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
   }
  },
@@ -1356,7 +1352,7 @@
   "cboe_vix3m": "ok: 80 rows, last event 2026-11-25, ingest {\"inserted\": 0, \"duplicates\": 80}",
   "cboe_vvix": "ok: 80 rows, last event 2026-11-25, ingest {\"inserted\": 0, \"duplicates\": 80}",
   "cboe_skew": "ok: 80 rows, last event 2026-11-25, ingest {\"inserted\": 0, \"duplicates\": 80}",
-  "wikimedia_company_attention": "ok: 6 rows, last event 2026-11-26, ingest {\"inserted\": 0, \"duplicates\": 6}",
+  "wikimedia_company_attention": "ok: 7 rows, last event 2026-11-27, ingest {\"inserted\": 1, \"duplicates\": 6}",
   "grok_x_stance": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
  },
  "interpretation": [
