@@ -1,8 +1,8 @@
 {
  "schema": "grokbot-desk/psychology/1",
- "generated_at": "Nov 29, 2026 at 11:39 AM ET",
- "generated_at_iso": "2026-11-29T11:39:43-05:00",
- "as_of": "2026-11-29T16:39:44.247866+00:00",
+ "generated_at": "Nov 29, 2026 at 7:20 PM ET",
+ "generated_at_iso": "2026-11-29T19:20:49-05:00",
+ "as_of": "2026-11-30T00:20:50.026959+00:00",
  "engine": {
   "name": "Psychology Engine",
   "version": "0.4.1",
@@ -25,35 +25,27 @@
    "key": "attention",
    "observed": true,
    "measures": {
-    "article_daily_user_pageviews": 320184.0
+    "article_daily_user_pageviews": 308009.5
    },
-   "observations": 3,
+   "observations": 2,
    "families": 1,
    "coverage": "single_family",
    "populations": [
     {
      "units": "article_daily_user_pageviews",
      "population": "English Wikipedia user page views, summed over the US-listed company articles the desk tracks (about 1,200)",
-     "value": 320184.0
+     "value": 308009.5
     }
    ]
   },
   {
    "key": "uncertainty",
-   "observed": true,
-   "measures": {
-    "VVIX_index_points": 115.38
-   },
-   "observations": 1,
-   "families": 1,
-   "coverage": "single_family",
-   "populations": [
-    {
-     "units": "VVIX_index_points",
-     "population": "CBOE VVIX (volatility of VIX), daily close",
-     "value": 115.38
-    }
-   ]
+   "observed": false,
+   "measures": null,
+   "observations": 0,
+   "families": 0,
+   "coverage": "unknown",
+   "populations": []
   },
   {
    "key": "disagreement",
@@ -76,25 +68,17 @@
   {
    "key": "stress",
    "observed": true,
-   "measures": null,
-   "observations": 4,
+   "measures": {
+    "VIX_index_points": 26.8
+   },
+   "observations": 1,
    "families": 1,
    "coverage": "single_family",
    "populations": [
     {
      "units": "VIX_index_points",
      "population": "CBOE Volatility Index (S&P 500 30-day implied volatility), daily close",
-     "value": 27.545
-    },
-    {
-     "units": "VIX3M_index_points",
-     "population": "CBOE 3-Month Volatility Index, daily close",
-     "value": 26.29
-    },
-    {
-     "units": "SKEW_index_points",
-     "population": "CBOE SKEW index (tail-risk pricing), daily close",
-     "value": 142.06
+     "value": 26.8
     }
    ]
   },
@@ -1231,7 +1215,7 @@
    "reason": null,
    "next_proxy": 24.5275,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-29T16:39:44.247866+00:00"
+   "as_of": "2026-11-30T00:20:50.026959+00:00"
   },
   {
    "source": "wikimedia_company_attention",
@@ -1241,27 +1225,27 @@
    "reason": null,
    "next_proxy": 273454.5,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-29T16:39:44.247866+00:00"
+   "as_of": "2026-11-30T00:20:50.026959+00:00"
   },
   {
    "source": "cboe_vvix",
    "target": "uncertainty",
    "units": "VVIX_index_points",
-   "status": "research_forecast",
-   "reason": null,
-   "next_proxy": 112.44999999999999,
+   "status": "abstain",
+   "reason": "Need five ordered fresh-ended observations with gaps <=72h",
+   "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-29T16:39:44.247866+00:00"
+   "as_of": "2026-11-30T00:20:50.026959+00:00"
   },
   {
    "source": "cboe_skew",
    "target": "stress",
    "units": "SKEW_index_points",
-   "status": "research_forecast",
-   "reason": null,
-   "next_proxy": 142.36,
+   "status": "abstain",
+   "reason": "Need five ordered fresh-ended observations with gaps <=72h",
+   "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-11-29T16:39:44.247866+00:00"
+   "as_of": "2026-11-30T00:20:50.026959+00:00"
   }
  ],
  "decision": {
@@ -1313,37 +1297,37 @@
   }
  ],
  "sources_active": 3,
- "evidence_rows": 8,
- "excluded_rows": 413,
+ "evidence_rows": 3,
+ "excluded_rows": 418,
  "source_health": {
   "cboe_vix": {
    "status": "ok",
-   "checked_at": "2026-11-29T16:39:44.155629+00:00",
+   "checked_at": "2026-11-30T00:20:49.997325+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vix3m": {
    "status": "ok",
-   "checked_at": "2026-11-29T16:39:44.196912+00:00",
+   "checked_at": "2026-11-30T00:20:50.006994+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vvix": {
    "status": "ok",
-   "checked_at": "2026-11-29T16:39:44.210681+00:00",
+   "checked_at": "2026-11-30T00:20:50.014578+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_skew": {
    "status": "ok",
-   "checked_at": "2026-11-29T16:39:44.224572+00:00",
+   "checked_at": "2026-11-30T00:20:50.021775+00:00",
    "detail": "80 rows from desk cache"
   },
   "wikimedia_company_attention": {
    "status": "ok",
-   "checked_at": "2026-11-29T16:39:44.244251+00:00",
+   "checked_at": "2026-11-30T00:20:50.022711+00:00",
    "detail": "7 rows from desk cache"
   },
   "grok_x_stance": {
    "status": "error",
-   "checked_at": "2026-11-29T16:39:44.247091+00:00",
+   "checked_at": "2026-11-30T00:20:50.024504+00:00",
    "detail": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
   }
  },
@@ -1352,7 +1336,7 @@
   "cboe_vix3m": "ok: 80 rows, last event 2026-11-25, ingest {\"inserted\": 0, \"duplicates\": 80}",
   "cboe_vvix": "ok: 80 rows, last event 2026-11-25, ingest {\"inserted\": 0, \"duplicates\": 80}",
   "cboe_skew": "ok: 80 rows, last event 2026-11-25, ingest {\"inserted\": 0, \"duplicates\": 80}",
-  "wikimedia_company_attention": "ok: 7 rows, last event 2026-11-27, ingest {\"inserted\": 1, \"duplicates\": 6}",
+  "wikimedia_company_attention": "ok: 7 rows, last event 2026-11-27, ingest {\"inserted\": 0, \"duplicates\": 7}",
   "grok_x_stance": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
  },
  "interpretation": [
