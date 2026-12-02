@@ -1,8 +1,8 @@
 {
  "schema": "grokbot-desk/psychology/1",
- "generated_at": "Dec 1, 2026 at 5:08 PM ET",
- "generated_at_iso": "2026-12-01T17:08:10-05:00",
- "as_of": "2026-12-01T22:08:11.162129+00:00",
+ "generated_at": "Dec 2, 2026 at 5:27 AM ET",
+ "generated_at_iso": "2026-12-02T05:27:59-05:00",
+ "as_of": "2026-12-02T10:28:39.114343+00:00",
  "engine": {
   "name": "Psychology Engine",
   "version": "0.4.1",
@@ -25,16 +25,16 @@
    "key": "attention",
    "observed": true,
    "measures": {
-    "article_daily_user_pageviews": 283434.6666666667
+    "article_daily_user_pageviews": 274496.5
    },
-   "observations": 3,
+   "observations": 2,
    "families": 1,
    "coverage": "single_family",
    "populations": [
     {
      "units": "article_daily_user_pageviews",
      "population": "English Wikipedia user page views, summed over the US-listed company articles the desk tracks (about 1,200)",
-     "value": 283434.667
+     "value": 274496.5
     }
    ]
   },
@@ -1239,7 +1239,7 @@
    "reason": null,
    "next_proxy": 20.86,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-01T22:08:11.162129+00:00"
+   "as_of": "2026-12-02T10:28:39.114343+00:00"
   },
   {
    "source": "wikimedia_company_attention",
@@ -1249,7 +1249,7 @@
    "reason": null,
    "next_proxy": 252459.25,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-01T22:08:11.162129+00:00"
+   "as_of": "2026-12-02T10:28:39.114343+00:00"
   },
   {
    "source": "cboe_vvix",
@@ -1259,7 +1259,7 @@
    "reason": null,
    "next_proxy": 96.7975,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-01T22:08:11.162129+00:00"
+   "as_of": "2026-12-02T10:28:39.114343+00:00"
   },
   {
    "source": "cboe_skew",
@@ -1269,7 +1269,7 @@
    "reason": null,
    "next_proxy": 150.48250000000002,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-01T22:08:11.162129+00:00"
+   "as_of": "2026-12-02T10:28:39.114343+00:00"
   }
  ],
  "decision": {
@@ -1321,37 +1321,37 @@
   }
  ],
  "sources_active": 3,
- "evidence_rows": 7,
- "excluded_rows": 424,
+ "evidence_rows": 6,
+ "excluded_rows": 425,
  "source_health": {
   "cboe_vix": {
    "status": "ok",
-   "checked_at": "2026-12-01T22:08:11.117334+00:00",
+   "checked_at": "2026-12-02T10:28:38.957072+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vix3m": {
    "status": "ok",
-   "checked_at": "2026-12-01T22:08:11.139581+00:00",
+   "checked_at": "2026-12-02T10:28:38.992262+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vvix": {
    "status": "ok",
-   "checked_at": "2026-12-01T22:08:11.151104+00:00",
+   "checked_at": "2026-12-02T10:28:39.026007+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_skew": {
    "status": "ok",
-   "checked_at": "2026-12-01T22:08:11.159164+00:00",
+   "checked_at": "2026-12-02T10:28:39.068591+00:00",
    "detail": "80 rows from desk cache"
   },
   "wikimedia_company_attention": {
    "status": "ok",
-   "checked_at": "2026-12-01T22:08:11.160707+00:00",
+   "checked_at": "2026-12-02T10:28:39.096688+00:00",
    "detail": "9 rows from desk cache"
   },
   "grok_x_stance": {
    "status": "error",
-   "checked_at": "2026-12-01T22:08:11.161844+00:00",
+   "checked_at": "2026-12-02T10:28:39.113656+00:00",
    "detail": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
   }
  },
