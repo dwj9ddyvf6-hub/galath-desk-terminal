@@ -5,21 +5,21 @@
  "rules_version": "1.4.13",
  "account_type": "paper account (simulated money)",
  "start_date": "2026-10-01",
- "generated_at": "Dec 3, 2026 at 4:22 PM ET",
- "generated_at_iso": "2026-12-03T16:22:43-05:00",
- "headline": "Market closed. By the latest marks (4:22 PM ET), the desk is up 0.22% versus the prior close and behind SPY by 7.89 percentage points since it started.",
+ "generated_at": "Dec 3, 2026 at 4:25 PM ET",
+ "generated_at_iso": "2026-12-03T16:25:54-05:00",
+ "headline": "Market closed. By the latest marks (4:25 PM ET), the desk is up 0.20% versus the prior close and behind SPY by 7.90 percentage points since it started.",
  "headline_scope": "last_close",
  "headline_as_of": "2026-12-03",
  "headline_basis": null,
  "account": {
-  "equity": 88245.35,
-  "cash": 58894.63,
+  "equity": 89007.85,
+  "cash": 59256.48,
   "start_equity": 100000.0,
-  "long_market_value": 29350.72,
-  "day_pl": 194.25,
-  "day_pl_pct": 0.219,
-  "total_pl": -11754.65,
-  "total_pl_pct": -11.755
+  "long_market_value": 29751.37,
+  "day_pl": 176.44,
+  "day_pl_pct": 0.199,
+  "total_pl": -10992.15,
+  "total_pl_pct": -10.992
  },
  "equity_curve": [
   {
@@ -155,24 +155,24 @@
    "spy_pct": -0.868
   },
   {
-   "t": "2026-12-03T16:22",
+   "t": "2026-12-03T16:25",
    "label": "now",
-   "desk_pct": -11.755,
+   "desk_pct": -10.992,
    "spy_pct": -3.058
   }
  ],
  "sizing": {
-  "holdings": 41,
+  "holdings": 40,
   "queued": 0,
-  "held_usd": 35178.0,
+  "held_usd": 31020.0,
   "queued_usd": 0.0,
-  "committed_usd": 35178.0,
+  "committed_usd": 31020.0,
   "budget_total_usd": 108002.0
  },
  "lanes": [
   {
    "lane": "1h",
-   "used": 2,
+   "used": 0,
    "queued": 0,
    "cap": 30,
    "label": "1H Swing",
@@ -180,14 +180,14 @@
    "test": false,
    "active": true,
    "budget_usd": 51750.0,
-   "committed_usd": 3169.0,
+   "committed_usd": 0.0,
    "over_budget": false,
    "closed_to_new": false,
    "legacy": false
   },
   {
    "lane": "1d",
-   "used": 5,
+   "used": 4,
    "queued": 0,
    "cap": 5,
    "label": "1D Green",
@@ -195,7 +195,7 @@
    "test": false,
    "active": true,
    "budget_usd": 8625.0,
-   "committed_usd": 8008.0,
+   "committed_usd": 6601.0,
    "over_budget": false,
    "closed_to_new": false,
    "legacy": false
@@ -217,7 +217,7 @@
   },
   {
    "lane": "daily-cyan",
-   "used": 19,
+   "used": 21,
    "queued": 0,
    "cap": 68,
    "label": "Daily Cyan",
@@ -225,7 +225,7 @@
    "test": false,
    "active": true,
    "budget_usd": 12500.0,
-   "committed_usd": 5689.0,
+   "committed_usd": 6107.0,
    "over_budget": false,
    "closed_to_new": false,
    "legacy": false
@@ -352,6 +352,58 @@
    "fear_gate": null
   },
   {
+   "symbol": "COKE",
+   "name": "Coca-Cola Consolidated, Inc. Common Stock",
+   "lane": "daily-cyan",
+   "strategy": "Daily Cyan",
+   "test": false,
+   "status": "open",
+   "qty": 1,
+   "qty_requested": null,
+   "entry_date": "Dec 3, 2026 at 3:35 PM ET",
+   "entry_price": 221.17,
+   "current_price": 220.86,
+   "unrealized_pct": -0.14,
+   "unrealized_usd": -0.31,
+   "day_change_pct": 0.24,
+   "realized_partial_usd": null,
+   "stop_pct": null,
+   "stop_price": null,
+   "exit_plan": "Time exit after 21 trading days",
+   "first_target_pct": null,
+   "hold": "21 trading days",
+   "planned_exit": "Jan 4, 2027",
+   "signal": null,
+   "entry_rule": "Next session open after the signal",
+   "fear_gate": null
+  },
+  {
+   "symbol": "TAP",
+   "name": "Molson Coors Beverage Company Class B",
+   "lane": "daily-cyan",
+   "strategy": "Daily Cyan",
+   "test": false,
+   "status": "open",
+   "qty": 5,
+   "qty_requested": null,
+   "entry_date": "Dec 3, 2026 at 3:35 PM ET",
+   "entry_price": 39.31,
+   "current_price": 39.52,
+   "unrealized_pct": 0.53,
+   "unrealized_usd": 1.05,
+   "day_change_pct": 1.52,
+   "realized_partial_usd": null,
+   "stop_pct": null,
+   "stop_price": null,
+   "exit_plan": "Time exit after 21 trading days",
+   "first_target_pct": null,
+   "hold": "21 trading days",
+   "planned_exit": "Jan 4, 2027",
+   "signal": null,
+   "entry_rule": "Next session open after the signal",
+   "fear_gate": null
+  },
+  {
    "symbol": "CHTR",
    "name": "Charter Communications, Inc. Class A Common Stock New",
    "lane": "daily-cyan",
@@ -440,10 +492,10 @@
    "qty_requested": null,
    "entry_date": "Nov 12, 2026 at 3:31 PM ET",
    "entry_price": 365.12,
-   "current_price": 362.31,
-   "unrealized_pct": -0.77,
-   "unrealized_usd": -8.43,
-   "day_change_pct": 0.11,
+   "current_price": 360.9467,
+   "unrealized_pct": -1.14,
+   "unrealized_usd": -12.52,
+   "day_change_pct": -0.26,
    "realized_partial_usd": null,
    "stop_pct": null,
    "stop_price": null,
@@ -612,58 +664,6 @@
    "fear_gate": null
   },
   {
-   "symbol": "STRL",
-   "name": "Sterling Infrastructure, Inc. Common Stock",
-   "lane": "1h",
-   "strategy": "1H Swing",
-   "test": false,
-   "status": "open",
-   "qty": 6,
-   "qty_requested": null,
-   "entry_date": "Nov 19, 2026 at 1:38 PM ET",
-   "entry_price": 277.21,
-   "current_price": null,
-   "unrealized_pct": null,
-   "unrealized_usd": null,
-   "day_change_pct": null,
-   "realized_partial_usd": null,
-   "stop_pct": null,
-   "stop_price": null,
-   "exit_plan": "Time exit after 60 hourly bars, with a protective stop",
-   "first_target_pct": null,
-   "hold": "60 hourly bars",
-   "planned_exit": "Dec 3, 2026",
-   "signal": "1H Swing consensus",
-   "entry_rule": "Next hourly bar, only while QQQ and the stock are both below their prior close",
-   "fear_gate": null
-  },
-  {
-   "symbol": "VRT",
-   "name": "Vertiv Holdings Co Class A Common Stock",
-   "lane": "1h",
-   "strategy": "1H Swing",
-   "test": false,
-   "status": "open",
-   "qty": 8,
-   "qty_requested": null,
-   "entry_date": "Nov 19, 2026 at 1:38 PM ET",
-   "entry_price": 188.21,
-   "current_price": null,
-   "unrealized_pct": null,
-   "unrealized_usd": null,
-   "day_change_pct": null,
-   "realized_partial_usd": null,
-   "stop_pct": null,
-   "stop_price": null,
-   "exit_plan": "Time exit after 60 hourly bars, with a protective stop",
-   "first_target_pct": null,
-   "hold": "60 hourly bars",
-   "planned_exit": "Dec 3, 2026",
-   "signal": "1H Swing consensus",
-   "entry_rule": "Next hourly bar, only while QQQ and the stock are both below their prior close",
-   "fear_gate": null
-  },
-  {
    "symbol": "RUSHA",
    "name": "Rush Enterprises, Inc. Common Stock Cl A",
    "lane": "daily-cyan",
@@ -752,10 +752,10 @@
    "qty_requested": null,
    "entry_date": "Nov 24, 2026 at 3:32 PM ET",
    "entry_price": 5.97,
-   "current_price": 8.9,
-   "unrealized_pct": 49.08,
-   "unrealized_usd": 281.28,
-   "day_change_pct": -3.57,
+   "current_price": 8.88,
+   "unrealized_pct": 48.74,
+   "unrealized_usd": 279.36,
+   "day_change_pct": -3.79,
    "realized_partial_usd": null,
    "stop_pct": null,
    "stop_price": null,
@@ -804,10 +804,10 @@
    "qty_requested": null,
    "entry_date": "Nov 25, 2026 at 3:32 PM ET",
    "entry_price": 41.52,
-   "current_price": 44.1,
-   "unrealized_pct": 6.21,
-   "unrealized_usd": 10.32,
-   "day_change_pct": -0.7,
+   "current_price": 44.1822,
+   "unrealized_pct": 6.41,
+   "unrealized_usd": 10.65,
+   "day_change_pct": -0.51,
    "realized_partial_usd": null,
    "stop_pct": null,
    "stop_price": null,
@@ -882,10 +882,10 @@
    "qty_requested": null,
    "entry_date": "Oct 14, 2026 at 3:40 PM ET",
    "entry_price": 1257.96,
-   "current_price": 1462.9,
-   "unrealized_pct": 16.29,
-   "unrealized_usd": 204.94,
-   "day_change_pct": 6.66,
+   "current_price": 1463.59,
+   "unrealized_pct": 16.35,
+   "unrealized_usd": 205.63,
+   "day_change_pct": 6.71,
    "realized_partial_usd": null,
    "stop_pct": null,
    "stop_price": null,
@@ -1090,10 +1090,10 @@
    "qty_requested": null,
    "entry_date": "Oct 7, 2026 at 3:59 PM ET",
    "entry_price": 79.82,
-   "current_price": 41.75,
-   "unrealized_pct": -47.69,
-   "unrealized_usd": -152.28,
-   "day_change_pct": 8.5,
+   "current_price": 41.67,
+   "unrealized_pct": -47.8,
+   "unrealized_usd": -152.6,
+   "day_change_pct": 8.29,
    "realized_partial_usd": null,
    "stop_pct": null,
    "stop_price": null,
@@ -1158,32 +1158,6 @@
    "fear_gate": "Not checked yet today (checked in the last 30 minutes before the close)"
   },
   {
-   "symbol": "RCL",
-   "name": "Royal Caribbean Group",
-   "lane": "1d",
-   "strategy": "1D Green",
-   "test": false,
-   "status": "open",
-   "qty": 5,
-   "qty_requested": null,
-   "entry_date": "Oct 8, 2026 at 3:59 PM ET",
-   "entry_price": 281.53,
-   "current_price": null,
-   "unrealized_pct": null,
-   "unrealized_usd": null,
-   "day_change_pct": null,
-   "realized_partial_usd": null,
-   "stop_pct": null,
-   "stop_price": null,
-   "exit_plan": "Time exit after 40 trading days",
-   "first_target_pct": null,
-   "hold": "40 trading days",
-   "planned_exit": "Dec 3, 2026",
-   "signal": "1D Green EMA cross",
-   "entry_rule": "Buys only on a down day for the market: at the afternoon check (last 30 minutes before the close), when QQQ and the stock are both below their prior close and the price is at most 2% above the signal-day close, with a capped limit order. Checked every trading day from Oct 5 to Oct 9; if no day qualifies the signal is dropped.",
-   "fear_gate": "Not checked yet today (checked in the last 30 minutes before the close)"
-  },
-  {
    "symbol": "ACMR",
    "name": "ACM Research, Inc. Class A Common Stock",
    "lane": "1w",
@@ -1220,10 +1194,10 @@
    "qty_requested": null,
    "entry_date": "Oct 9, 2026 at 3:42 PM ET",
    "entry_price": 41.47,
-   "current_price": 40.4,
-   "unrealized_pct": -2.58,
-   "unrealized_usd": -42.8,
-   "day_change_pct": -2.06,
+   "current_price": 40.1,
+   "unrealized_pct": -3.3,
+   "unrealized_usd": -54.8,
+   "day_change_pct": -2.79,
    "realized_partial_usd": null,
    "stop_pct": null,
    "stop_price": null,
@@ -1272,10 +1246,10 @@
    "qty_requested": null,
    "entry_date": "Oct 9, 2026 at 3:42 PM ET",
    "entry_price": 138.744,
-   "current_price": 47.9701,
-   "unrealized_pct": -65.43,
-   "unrealized_usd": -907.74,
-   "day_change_pct": 13.94,
+   "current_price": 47.92,
+   "unrealized_pct": -65.46,
+   "unrealized_usd": -908.24,
+   "day_change_pct": 13.82,
    "realized_partial_usd": null,
    "stop_pct": null,
    "stop_price": null,
@@ -2466,29 +2440,77 @@
    "closed_date": "Dec 3, 2026 at 9:34 AM ET",
    "realized_usd": -31.34,
    "realized_pct": -17.46
+  },
+  {
+   "symbol": "VRT",
+   "lane": "1h",
+   "strategy": "1H Swing",
+   "test": false,
+   "qty": 8,
+   "entry_price": 188.21,
+   "exit_price": 206.7175,
+   "exit_kinds": [
+    "TX"
+   ],
+   "entry_date": "Nov 19, 2026 at 1:38 PM ET",
+   "closed_date": "Dec 3, 2026 at 10:15 AM ET",
+   "realized_usd": 148.06,
+   "realized_pct": 9.83
+  },
+  {
+   "symbol": "STRL",
+   "lane": "1h",
+   "strategy": "1H Swing",
+   "test": false,
+   "qty": 6,
+   "entry_price": 277.21,
+   "exit_price": 338.02,
+   "exit_kinds": [
+    "TX"
+   ],
+   "entry_date": "Nov 19, 2026 at 1:38 PM ET",
+   "closed_date": "Dec 3, 2026 at 11:10 AM ET",
+   "realized_usd": 364.86,
+   "realized_pct": 21.94
+  },
+  {
+   "symbol": "RCL",
+   "lane": "1d",
+   "strategy": "1D Green",
+   "test": false,
+   "qty": 5,
+   "entry_price": 281.53,
+   "exit_price": 334.86,
+   "exit_kinds": [
+    "TX"
+   ],
+   "entry_date": "Oct 8, 2026 at 3:59 PM ET",
+   "closed_date": "Dec 3, 2026 at 3:40 PM ET",
+   "realized_usd": 266.65,
+   "realized_pct": 18.94
   }
  ],
  "stats": {
-  "closed": 72,
-  "wins": 14,
-  "win_rate_pct": 19.4,
-  "realized_usd": -10503.58,
-  "open_in_profit": 19,
-  "open": 41,
+  "closed": 75,
+  "wins": 17,
+  "win_rate_pct": 22.7,
+  "realized_usd": -9724.01,
+  "open_in_profit": 20,
+  "open": 40,
   "queued": 0,
-  "positions_total": 41
+  "positions_total": 40
  },
  "breakdown": [
   {
    "lane": "daily-cyan",
    "strategy": "Daily Cyan",
    "test": false,
-   "open": 19,
+   "open": 21,
    "queued": 0,
    "closed": 41,
    "wins": 9,
    "realized_usd": -1252.16,
-   "unrealized_usd": 303.73,
+   "unrealized_usd": 302.88,
    "avg_return_pct": -6.21,
    "win_rate_closed_pct": 22.0
   },
@@ -2501,35 +2523,35 @@
    "closed": 4,
    "wins": 0,
    "realized_usd": -881.45,
-   "unrealized_usd": -2292.36,
+   "unrealized_usd": -2296.58,
    "avg_return_pct": -17.67,
    "win_rate_closed_pct": 0.0
-  },
-  {
-   "lane": "1h",
-   "strategy": "1H Swing",
-   "test": false,
-   "open": 2,
-   "queued": 0,
-   "closed": 24,
-   "wins": 5,
-   "realized_usd": -7566.81,
-   "unrealized_usd": 0.0,
-   "avg_return_pct": -12.66,
-   "win_rate_closed_pct": 20.8
   },
   {
    "lane": "1d",
    "strategy": "1D Green",
    "test": false,
-   "open": 5,
+   "open": 4,
    "queued": 0,
-   "closed": 1,
-   "wins": 0,
-   "realized_usd": -645.83,
-   "unrealized_usd": 737.56,
-   "avg_return_pct": -39.5,
-   "win_rate_closed_pct": 0.0
+   "closed": 2,
+   "wins": 1,
+   "realized_usd": -379.18,
+   "unrealized_usd": 725.56,
+   "avg_return_pct": -10.28,
+   "win_rate_closed_pct": 50.0
+  },
+  {
+   "lane": "1h",
+   "strategy": "1H Swing",
+   "test": false,
+   "open": 0,
+   "queued": 0,
+   "closed": 26,
+   "wins": 7,
+   "realized_usd": -7053.89,
+   "unrealized_usd": 0.0,
+   "avg_return_pct": -10.46,
+   "win_rate_closed_pct": 26.9
   },
   {
    "lane": "other",
@@ -2546,12 +2568,12 @@
   }
  ],
  "last_pass": {
-  "phase": "slot 09:35 +w_swing_heal",
+  "phase": "slot 16:01",
   "mode": "live-paper",
-  "at": "Dec 3, 2026 at 9:57 AM ET",
+  "at": "Dec 3, 2026 at 4:23 PM ET",
   "completed": true,
   "status": "attention",
-  "fires_offered": 935,
+  "fires_offered": 959,
   "orders_sent": 0,
   "positions_open": 36,
   "queued": 1,
@@ -2559,7 +2581,7 @@
   "close_pass_exit": null,
   "ledger_verify": "ok",
   "ledger_chain_ok": true,
-  "ledger_records": 19278,
+  "ledger_records": 19477,
   "passes_today": null,
   "locks": null,
   "health": {
@@ -2568,6 +2590,9 @@
    "missed": null,
    "moc_missed": null,
    "audited": null,
+   "data_unavailable": null,
+   "data_at": null,
+   "data_bad_pct": null,
    "exec_day": null,
    "exec_n": null,
    "exec_bps": null,
@@ -2593,9 +2618,6 @@
    "kronos_signal_day": "2026-11-30",
    "kronos_age_sessions": 1,
    "kronos_note": null,
-   "data_unavailable": null,
-   "data_at": null,
-   "data_bad_pct": null,
    "box_asleep_rth_min": null,
    "box_suspends": null,
    "box_crit_hits": null
@@ -2603,9 +2625,44 @@
  },
  "skips_today": [
   {
+   "symbol": "ACM",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "AEE",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "CAG",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "COKE",
+   "reason": "already held or queued",
+   "detail": "lane budget used up"
+  },
+  {
+   "symbol": "COMP",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "CPB",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
    "symbol": "CVNA",
    "reason": "budget full",
    "detail": "lane cap: lane slots full"
+  },
+  {
+   "symbol": "FG",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
   },
   {
    "symbol": "GME",
@@ -2613,9 +2670,64 @@
    "detail": "lane cap: lane slots full"
   },
   {
+   "symbol": "HPQ",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "HUBS",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "IBP",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "KNTK",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "LUV",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "MHK",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "MKTX",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "PPC",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
    "symbol": "PRCT",
    "reason": "budget full",
    "detail": "lane cap: lane slots full"
+  },
+  {
+   "symbol": "PRI",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "REYN",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "SARO",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
   },
   {
    "symbol": "SHAK",
@@ -2623,30 +2735,46 @@
    "detail": "lane cap: lane slots full"
   },
   {
+   "symbol": "TAP",
+   "reason": "already held or queued",
+   "detail": "lane budget used up"
+  },
+  {
    "symbol": "TXN",
    "reason": "budget full",
    "detail": "lane cap: lane slots full"
+  },
+  {
+   "symbol": "WDFC",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
+  },
+  {
+   "symbol": "WEC",
+   "reason": "timing window",
+   "detail": "window closed without a fear day"
   }
  ],
  "skips_today_counts": {
-  "already held or queued": 1,
-  "budget full": 4
+  "already held or queued": 3,
+  "budget full": 4,
+  "timing window": 19
  },
  "track_record": {
   "period_start": "2026-10-01",
   "period_text": "Since Oct 1, 2026 (desk start)",
-  "closed_trades": 72,
-  "wins": 14,
-  "win_rate_pct": 19.4,
-  "avg_hold_days": 18.6,
-  "avg_return_pct": -10.0,
-  "total_pl_usd": -11754.65,
-  "total_pl_pct": -11.755,
-  "realized_pl_usd": -10503.58,
-  "unrealized_pl_usd": -1251.07,
+  "closed_trades": 75,
+  "wins": 17,
+  "win_rate_pct": 22.7,
+  "avg_hold_days": 19.0,
+  "avg_return_pct": -8.92,
+  "total_pl_usd": -10992.15,
+  "total_pl_pct": -10.992,
+  "realized_pl_usd": -9724.01,
+  "unrealized_pl_usd": -1268.14,
   "max_drawdown": {
-   "pct": -13.14,
-   "usd": -13467.23,
+   "pct": -13.15,
+   "usd": -13485.04,
    "peak_date": "Oct 6",
    "trough_date": "Dec 3",
    "basis": "hourly account equity marks from the broker paper account, plus the latest mark"
@@ -2656,17 +2784,17 @@
   {
    "strategy": "1H Swing",
    "test": false,
-   "closed_trades": 24,
-   "wins": 5,
+   "closed_trades": 26,
+   "wins": 7,
    "holdings": 0,
-   "win_rate_pct": 20.8,
-   "avg_return_pct": -12.66,
-   "avg_hold_days": 8.6,
+   "win_rate_pct": 26.9,
+   "avg_return_pct": -10.46,
+   "avg_hold_days": 9.0,
    "holdings_avg_unrealized_pct": null,
    "small_sample": false,
    "research": null,
    "research_text": null,
-   "live_text": "Live so far: 24 closed trades, 5 winners, -12.66% average, held 8.6 days on average.",
+   "live_text": "Live so far: 26 closed trades, 7 winners, -10.46% average, held 9 days on average.",
    "caution": null
   },
   {
@@ -2678,47 +2806,86 @@
    "win_rate_pct": 0.0,
    "avg_return_pct": -17.67,
    "avg_hold_days": 12.8,
-   "holdings_avg_unrealized_pct": -14.69,
+   "holdings_avg_unrealized_pct": -14.72,
    "small_sample": true,
    "research": null,
    "research_text": null,
-   "live_text": "Live so far: 4 closed trades, 0 winners, -17.67% average, held 12.8 days on average. 15 holdings open now, -14.69% on average (unrealized).",
+   "live_text": "Live so far: 4 closed trades, 0 winners, -17.67% average, held 12.8 days on average. 15 holdings open now, -14.72% on average (unrealized).",
    "caution": "Small sample: 4 closed trades so far."
   },
   {
    "strategy": "1D Green",
    "test": false,
-   "closed_trades": 1,
-   "wins": 0,
+   "closed_trades": 2,
+   "wins": 1,
    "holdings": 4,
-   "win_rate_pct": 0.0,
-   "avg_return_pct": -39.5,
+   "win_rate_pct": 50.0,
+   "avg_return_pct": -10.28,
    "avg_hold_days": 56.0,
-   "holdings_avg_unrealized_pct": 11.09,
+   "holdings_avg_unrealized_pct": 10.91,
    "small_sample": true,
    "research": null,
    "research_text": null,
-   "live_text": "Live so far: 1 closed trade, 0 winners, -39.50% average, held 56 days on average. 4 holdings open now, +11.09% on average (unrealized).",
-   "caution": "Small sample: 1 closed trade so far."
+   "live_text": "Live so far: 2 closed trades, 1 winner, -10.28% average, held 56 days on average. 4 holdings open now, +10.91% on average (unrealized).",
+   "caution": "Small sample: 2 closed trades so far."
   },
   {
    "strategy": "Daily Cyan",
    "test": false,
    "closed_trades": 41,
    "wins": 9,
-   "holdings": 19,
+   "holdings": 21,
    "win_rate_pct": 22.0,
    "avg_return_pct": -6.21,
    "avg_hold_days": 23.6,
-   "holdings_avg_unrealized_pct": 3.19,
+   "holdings_avg_unrealized_pct": 2.9,
    "small_sample": false,
    "research": null,
    "research_text": null,
-   "live_text": "Live so far: 41 closed trades, 9 winners, -6.21% average, held 23.6 days on average. 19 holdings open now, +3.19% on average (unrealized).",
+   "live_text": "Live so far: 41 closed trades, 9 winners, -6.21% average, held 23.6 days on average. 21 holdings open now, +2.90% on average (unrealized).",
    "caution": null
   }
  ],
  "closed_trades_log": [
+  {
+   "symbol": "RCL",
+   "strategy": "1D Green",
+   "why": "1D Green: daily Green buy signal on a name from the desk's daily watch list",
+   "test": false,
+   "entry_date": "Oct 8, 2026",
+   "entry_price": 281.53,
+   "exit_date": "Dec 3, 2026",
+   "exit_price": 334.86,
+   "hold_days": 56.0,
+   "pnl_usd": 266.65,
+   "pnl_pct": 18.94
+  },
+  {
+   "symbol": "STRL",
+   "strategy": "1H Swing",
+   "why": "1H Swing: systematic signal",
+   "test": false,
+   "entry_date": "Nov 19, 2026",
+   "entry_price": 277.21,
+   "exit_date": "Dec 3, 2026",
+   "exit_price": 338.02,
+   "hold_days": 13.9,
+   "pnl_usd": 364.86,
+   "pnl_pct": 21.94
+  },
+  {
+   "symbol": "VRT",
+   "strategy": "1H Swing",
+   "why": "1H Swing: systematic signal",
+   "test": false,
+   "entry_date": "Nov 19, 2026",
+   "entry_price": 188.21,
+   "exit_date": "Dec 3, 2026",
+   "exit_price": 206.7175,
+   "hold_days": 13.9,
+   "pnl_usd": 148.06,
+   "pnl_pct": 9.83
+  },
   {
    "symbol": "AI",
    "strategy": "Daily Cyan",
@@ -3714,9 +3881,9 @@
     "strategy": "1D Green",
     "why": "1D Green: daily Green buy signal on a name from the desk's daily watch list",
     "test": false,
-    "value_usd": 1616.0,
-    "unrealized_usd": -42.8,
-    "unrealized_pct": -2.58
+    "value_usd": 1604.0,
+    "unrealized_usd": -54.8,
+    "unrealized_pct": -3.3
    },
    {
     "symbol": "KVYO",
@@ -3744,9 +3911,9 @@
     "strategy": "1W Cyan & Green",
     "why": "1W Cyan & Green: weekly Cyan or Green buy signal matching a researched entry pattern, held for the long run",
     "test": false,
-    "value_usd": 1462.9,
-    "unrealized_usd": 204.94,
-    "unrealized_pct": 16.29
+    "value_usd": 1463.59,
+    "unrealized_usd": 205.63,
+    "unrealized_pct": 16.35
    },
    {
     "symbol": "FRPT",
@@ -3814,9 +3981,9 @@
     "strategy": "1W Cyan & Green",
     "why": "1W Cyan & Green: systematic signal",
     "test": false,
-    "value_usd": 1086.93,
-    "unrealized_usd": -8.43,
-    "unrealized_pct": -0.77
+    "value_usd": 1082.84,
+    "unrealized_usd": -12.52,
+    "unrealized_pct": -1.14
    },
    {
     "symbol": "ONTO",
@@ -3844,9 +4011,9 @@
     "strategy": "Daily Cyan",
     "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
     "test": false,
-    "value_usd": 854.4,
-    "unrealized_usd": 281.28,
-    "unrealized_pct": 49.08
+    "value_usd": 852.48,
+    "unrealized_usd": 279.36,
+    "unrealized_pct": 48.74
    },
    {
     "symbol": "NABL",
@@ -3894,15 +4061,15 @@
     "strategy": "1W Cyan & Green",
     "why": "1W Cyan & Green: weekly Cyan or Green buy signal matching a researched entry pattern, held for the long run",
     "test": false,
-    "value_usd": 479.7,
-    "unrealized_usd": -907.74,
-    "unrealized_pct": -65.42
+    "value_usd": 479.2,
+    "unrealized_usd": -908.24,
+    "unrealized_pct": -65.46
    },
    {
     "symbol": "COKE",
     "name": "Coca-Cola Consolidated, Inc. Common Stock",
-    "strategy": null,
-    "why": "Desk strategy: systematic signal",
+    "strategy": "Daily Cyan",
+    "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
     "test": false,
     "value_usd": 220.86,
     "unrealized_usd": -0.31,
@@ -3961,8 +4128,8 @@
    {
     "symbol": "TAP",
     "name": "Molson Coors Beverage Company Class B",
-    "strategy": null,
-    "why": "Desk strategy: systematic signal",
+    "strategy": "Daily Cyan",
+    "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
     "test": false,
     "value_usd": 197.6,
     "unrealized_usd": 1.05,
@@ -4004,9 +4171,9 @@
     "strategy": "Daily Cyan",
     "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
     "test": false,
-    "value_usd": 176.4,
-    "unrealized_usd": 10.32,
-    "unrealized_pct": 6.21
+    "value_usd": 176.73,
+    "unrealized_usd": 10.65,
+    "unrealized_pct": 6.41
    },
    {
     "symbol": "AXTI",
@@ -4014,9 +4181,9 @@
     "strategy": "1W Cyan & Green",
     "why": "1W Cyan & Green: weekly Cyan or Green buy signal matching a researched entry pattern, held for the long run",
     "test": false,
-    "value_usd": 167.0,
-    "unrealized_usd": -152.28,
-    "unrealized_pct": -47.7
+    "value_usd": 166.68,
+    "unrealized_usd": -152.6,
+    "unrealized_pct": -47.8
    },
    {
     "symbol": "SHAK",
@@ -4080,7 +4247,7 @@
    }
   ],
   "count": 40,
-  "total_value_usd": 29350.72,
+  "total_value_usd": 29751.37,
   "source": "broker paper account positions (marks)",
   "unavailable": null
  },
@@ -4095,31 +4262,32 @@
     "label": "1W Cyan & Green",
     "lane": "1w",
     "holdings": 15,
-    "value_usd": null
+    "value_usd": 16015.03
    },
    {
     "label": "Daily Cyan",
     "lane": "daily-cyan",
-    "holdings": 19,
-    "value_usd": null
+    "holdings": 21,
+    "value_usd": 6409.94
    },
    {
     "label": "1D Green",
     "lane": "1d",
-    "holdings": 5,
-    "value_usd": null
+    "holdings": 4,
+    "value_usd": 7326.4
    }
   ],
-  "holdings": 39,
-  "value_usd": null,
-  "equity_pct": null,
-  "beta_iwm": null,
-  "beta_coverage_pct": null,
-  "iwm_equivalent_usd": null,
-  "pnl_usd": null,
-  "return_on_cost_pct": null,
-  "iwm_since_start_pct": null,
-  "as_of": null,
+  "holdings": 40,
+  "value_usd": 29751.37,
+  "equity_pct": 33.41,
+  "beta_iwm": 1.33,
+  "beta_coverage_pct": 100.0,
+  "iwm_equivalent_usd": 39569.32,
+  "pnl_usd": -3780.93,
+  "return_on_cost_pct": -7.01,
+  "iwm_since_start_pct": -0.464,
+  "as_of": "2026-12-03",
+  "unavailable": null,
   "history": [
    {
     "date": "2026-10-05",
@@ -4208,9 +4376,16 @@
     "beta_iwm": 2.26,
     "return_on_cost_pct": -13.11,
     "iwm_since_start_pct": -2.396
+   },
+   {
+    "date": "2026-12-03",
+    "value_usd": 29751.37,
+    "equity_pct": 33.41,
+    "beta_iwm": 1.33,
+    "return_on_cost_pct": -7.01,
+    "iwm_since_start_pct": -0.464
    }
-  ],
-  "unavailable": "Live marks are temporarily unavailable, so the small-cap long-beta line is not updated right now."
+  ]
  },
  "second_desk": {
   "title": "Second desk (separate paper account)",
@@ -4357,18 +4532,18 @@
    "plain": "Wikipedia page views for the 1,227 US companies tracked are running 24% below their usual level (typical company, past week compared with the prior three months). 9 of them are seeing unusually heavy attention."
   },
   "account": {
-   "equity": 92679.76,
+   "equity": 92684.48,
    "cash": -16619.0,
    "start_equity": 100000.0,
-   "day_pl": -517.07,
-   "day_pl_pct": -0.555,
-   "total_pl": -7320.24,
-   "total_pl_pct": -7.32
+   "day_pl": -512.35,
+   "day_pl_pct": -0.55,
+   "total_pl": -7315.52,
+   "total_pl_pct": -7.316
   },
   "counts": {
-   "open": 122,
+   "open": 120,
    "queued": 1,
-   "closed": 146
+   "closed": 149
   },
   "positions": [
    {
@@ -4417,9 +4592,9 @@
     "queued": false,
     "qty": 2.0,
     "entry_price": 419.74,
-    "current_price": 398.0,
-    "unrealized_usd": -43.48,
-    "unrealized_pct": -5.18,
+    "current_price": 400.0,
+    "unrealized_usd": -39.48,
+    "unrealized_pct": -4.7,
     "entry_date": "2026-12-02",
     "stop_pct": null,
     "stop_price": null,
@@ -4517,9 +4692,9 @@
     "queued": false,
     "qty": 106.0,
     "entry_price": 8.81,
-    "current_price": 10.84,
-    "unrealized_usd": 215.18,
-    "unrealized_pct": 23.04,
+    "current_price": 10.8221,
+    "unrealized_usd": 213.28,
+    "unrealized_pct": 22.84,
     "entry_date": "2026-11-16",
     "stop_pct": null,
     "stop_price": null,
@@ -4592,6 +4767,26 @@
     "fear_gate": null
    },
    {
+    "symbol": "CAG",
+    "strategy": "Second desk strategy",
+    "queued": false,
+    "qty": 63.0,
+    "entry_price": 14.57,
+    "current_price": 14.79,
+    "unrealized_usd": 13.86,
+    "unrealized_pct": 1.51,
+    "entry_date": "2026-12-03",
+    "stop_pct": null,
+    "stop_price": null,
+    "exit_plan": "Time exit after 22 trading days",
+    "first_target_pct": null,
+    "hold": "22 trading days",
+    "planned_exit": "Jan 5, 2027",
+    "signal": "Rules model signal (daily)",
+    "entry_rule": "Next session open after the signal",
+    "fear_gate": null
+   },
+   {
     "symbol": "CAKE",
     "strategy": "Lab 1D Green",
     "queued": false,
@@ -4657,9 +4852,9 @@
     "queued": false,
     "qty": 74.0,
     "entry_price": 12.22,
-    "current_price": 12.37,
-    "unrealized_usd": 11.1,
-    "unrealized_pct": 1.23,
+    "current_price": 12.35,
+    "unrealized_usd": 9.62,
+    "unrealized_pct": 1.06,
     "entry_date": "2026-11-17",
     "stop_pct": null,
     "stop_price": null,
@@ -4697,9 +4892,9 @@
     "queued": false,
     "qty": 8.0,
     "entry_price": 119.19,
-    "current_price": 120.24,
-    "unrealized_usd": 8.4,
-    "unrealized_pct": 0.88,
+    "current_price": 120.4158,
+    "unrealized_usd": 9.81,
+    "unrealized_pct": 1.03,
     "entry_date": "2026-11-17",
     "stop_pct": null,
     "stop_price": null,
@@ -4748,26 +4943,6 @@
     "hold": "22 trading days",
     "planned_exit": "Dec 15, 2026",
     "signal": "Rules model signal (daily)",
-    "entry_rule": "Next session open after the signal",
-    "fear_gate": null
-   },
-   {
-    "symbol": "CHRD",
-    "strategy": "Lab 1W Cyan",
-    "queued": false,
-    "qty": 6.0,
-    "entry_price": 151.71,
-    "current_price": 128.805,
-    "unrealized_usd": -137.43,
-    "unrealized_pct": -15.1,
-    "entry_date": "2026-10-20",
-    "stop_pct": null,
-    "stop_price": null,
-    "exit_plan": "Time exit after 126 trading days",
-    "first_target_pct": null,
-    "hold": "126 trading days",
-    "planned_exit": "Apr 21, 2027",
-    "signal": null,
     "entry_rule": "Next session open after the signal",
     "fear_gate": null
    },
@@ -5037,9 +5212,9 @@
     "queued": false,
     "qty": 9.0,
     "entry_price": 101.79,
-    "current_price": 100.56,
-    "unrealized_usd": -11.07,
-    "unrealized_pct": -1.21,
+    "current_price": 100.7898,
+    "unrealized_usd": -9.0,
+    "unrealized_pct": -0.98,
     "entry_date": "2026-10-22",
     "stop_pct": null,
     "stop_price": null,
@@ -5597,9 +5772,9 @@
     "queued": false,
     "qty": 38.0,
     "entry_price": 25.0,
-    "current_price": 25.41,
-    "unrealized_usd": 15.58,
-    "unrealized_pct": 1.64,
+    "current_price": 25.38,
+    "unrealized_usd": 14.44,
+    "unrealized_pct": 1.52,
     "entry_date": "2026-11-19",
     "stop_pct": null,
     "stop_price": null,
@@ -5617,9 +5792,9 @@
     "queued": false,
     "qty": 38.0,
     "entry_price": 24.9963,
-    "current_price": 25.41,
-    "unrealized_usd": 15.72,
-    "unrealized_pct": 1.66,
+    "current_price": 25.38,
+    "unrealized_usd": 14.58,
+    "unrealized_pct": 1.54,
     "entry_date": "2026-11-19",
     "stop_pct": null,
     "stop_price": null,
@@ -5637,9 +5812,9 @@
     "queued": false,
     "qty": 9.0,
     "entry_price": 93.21,
-    "current_price": 94.9717,
-    "unrealized_usd": 15.86,
-    "unrealized_pct": 1.89,
+    "current_price": 94.6985,
+    "unrealized_usd": 13.4,
+    "unrealized_pct": 1.6,
     "entry_date": "2026-10-20",
     "stop_pct": null,
     "stop_price": null,
@@ -5837,9 +6012,9 @@
     "queued": false,
     "qty": 5.0,
     "entry_price": 149.08,
-    "current_price": 142.75,
-    "unrealized_usd": -31.65,
-    "unrealized_pct": -4.25,
+    "current_price": 142.3701,
+    "unrealized_usd": -33.55,
+    "unrealized_pct": -4.5,
     "entry_date": "2026-10-22",
     "stop_pct": null,
     "stop_price": null,
@@ -5897,9 +6072,9 @@
     "queued": false,
     "qty": 11.0,
     "entry_price": 86.19,
-    "current_price": 87.69,
-    "unrealized_usd": 16.5,
-    "unrealized_pct": 1.74,
+    "current_price": 87.7,
+    "unrealized_usd": 16.61,
+    "unrealized_pct": 1.75,
     "entry_date": "2026-11-10",
     "stop_pct": null,
     "stop_price": null,
@@ -5977,9 +6152,9 @@
     "queued": false,
     "qty": 137.0,
     "entry_price": 5.97,
-    "current_price": 8.9,
-    "unrealized_usd": 401.41,
-    "unrealized_pct": 49.08,
+    "current_price": 8.88,
+    "unrealized_usd": 398.67,
+    "unrealized_pct": 48.74,
     "entry_date": "2026-11-24",
     "stop_pct": null,
     "stop_price": null,
@@ -5997,9 +6172,9 @@
     "queued": false,
     "qty": 137.0,
     "entry_price": 5.97,
-    "current_price": 8.9,
-    "unrealized_usd": 401.41,
-    "unrealized_pct": 49.08,
+    "current_price": 8.88,
+    "unrealized_usd": 398.67,
+    "unrealized_pct": 48.74,
     "entry_date": "2026-11-24",
     "stop_pct": null,
     "stop_price": null,
@@ -6352,34 +6527,14 @@
     "fear_gate": null
    },
    {
-    "symbol": "STRL",
-    "strategy": "Library Hourly",
-    "queued": false,
-    "qty": 3.0,
-    "entry_price": 277.19,
-    "current_price": 325.18,
-    "unrealized_usd": 143.97,
-    "unrealized_pct": 17.31,
-    "entry_date": "2026-11-19",
-    "stop_pct": null,
-    "stop_price": null,
-    "exit_plan": "Time exit after 60 trading days",
-    "first_target_pct": null,
-    "hold": "60 trading days",
-    "planned_exit": "Dec 3, 2026",
-    "signal": null,
-    "entry_rule": "Next session open after the signal",
-    "fear_gate": null
-   },
-   {
     "symbol": "SWKS",
     "strategy": "1W Cyan mid/large",
     "queued": false,
     "qty": 11.0,
     "entry_price": 84.89,
-    "current_price": 81.78,
-    "unrealized_usd": -34.21,
-    "unrealized_pct": -3.66,
+    "current_price": 81.94,
+    "unrealized_usd": -32.45,
+    "unrealized_pct": -3.48,
     "entry_date": "2026-11-02",
     "stop_pct": null,
     "stop_price": null,
@@ -6692,26 +6847,6 @@
     "fear_gate": null
    },
    {
-    "symbol": "VRT",
-    "strategy": "Library Hourly",
-    "queued": false,
-    "qty": 5.0,
-    "entry_price": 187.94,
-    "current_price": 206.11,
-    "unrealized_usd": 90.85,
-    "unrealized_pct": 9.67,
-    "entry_date": "2026-11-19",
-    "stop_pct": null,
-    "stop_price": null,
-    "exit_plan": "Time exit after 60 trading days",
-    "first_target_pct": null,
-    "hold": "60 trading days",
-    "planned_exit": "Dec 3, 2026",
-    "signal": null,
-    "entry_rule": "Next session open after the signal",
-    "fear_gate": null
-   },
-   {
     "symbol": "VSTS",
     "strategy": "Breakout leaders small caps",
     "queued": false,
@@ -6797,9 +6932,9 @@
     "queued": false,
     "qty": 26.0,
     "entry_price": 36.6027,
-    "current_price": 36.0801,
-    "unrealized_usd": -13.59,
-    "unrealized_pct": -1.43,
+    "current_price": 36.4984,
+    "unrealized_usd": -2.71,
+    "unrealized_pct": -0.28,
     "entry_date": "2026-12-02",
     "stop_pct": null,
     "stop_price": null,
@@ -8292,6 +8427,36 @@
     "realized_usd": -153.91,
     "realized_pct": -19.06,
     "closed_date": "2026-12-03"
+   },
+   {
+    "symbol": "CHRD",
+    "strategy": "Lab 1W Cyan",
+    "qty": 6.0,
+    "entry_price": 151.71,
+    "exit_price": 128.94,
+    "realized_usd": -136.62,
+    "realized_pct": -15.01,
+    "closed_date": "2026-12-03"
+   },
+   {
+    "symbol": "STRL",
+    "strategy": "Library Hourly",
+    "qty": 3.0,
+    "entry_price": 277.19,
+    "exit_price": 338.02,
+    "realized_usd": 182.49,
+    "realized_pct": 21.95,
+    "closed_date": "2026-12-03"
+   },
+   {
+    "symbol": "VRT",
+    "strategy": "Library Hourly",
+    "qty": 5.0,
+    "entry_price": 187.94,
+    "exit_price": 206.77,
+    "realized_usd": 94.15,
+    "realized_pct": 10.02,
+    "closed_date": "2026-12-03"
    }
   ],
   "equity_curve": [
@@ -8400,24 +8565,24 @@
     "equity": 92679.76
    }
   ],
-  "realized_usd": -11971.41,
-  "unrealized_usd": 4491.05,
+  "realized_usd": -11831.39,
+  "unrealized_usd": 4412.25,
   "start_date": "2026-10-12",
-  "as_of": "Dec 3, 2026 at 4:22 PM ET",
+  "as_of": "Dec 3, 2026 at 4:25 PM ET",
   "stale": false,
   "note": "Runs on its own paper account with simulated money. Its numbers are kept completely apart from the main desk.",
   "unavailable": null,
   "panels": {
    "headline": "The test desk is down 7.32% since it started and behind SPY by 2.25 percentage points.",
    "stats": {
-    "closed": 146,
-    "wins": 31,
-    "win_rate_pct": 21.2,
-    "realized_usd": -11971.41,
-    "open_in_profit": 73,
-    "open": 122,
+    "closed": 149,
+    "wins": 33,
+    "win_rate_pct": 22.1,
+    "realized_usd": -11831.39,
+    "open_in_profit": 72,
+    "open": 120,
     "queued": 1,
-    "positions_total": 123
+    "positions_total": 121
    },
    "positions": [
     {
@@ -8480,9 +8645,9 @@
      "qty": 2.0,
      "entry_date": "Dec 2, 2026",
      "entry_price": 419.74,
-     "current_price": 398.0,
-     "unrealized_pct": -5.18,
-     "unrealized_usd": -43.48,
+     "current_price": 400.0,
+     "unrealized_pct": -4.7,
+     "unrealized_usd": -39.48,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -8605,9 +8770,9 @@
      "qty": 106.0,
      "entry_date": "Nov 16, 2026",
      "entry_price": 8.81,
-     "current_price": 10.84,
-     "unrealized_pct": 23.04,
-     "unrealized_usd": 215.18,
+     "current_price": 10.8221,
+     "unrealized_pct": 22.84,
+     "unrealized_usd": 213.28,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -8691,6 +8856,31 @@
      "first_target_pct": null,
      "hold": "64 trading days",
      "planned_exit": "Feb 2, 2027",
+     "signal": "Rules model signal (daily)",
+     "entry_rule": "Next session open after the signal",
+     "fear_gate": null
+    },
+    {
+     "symbol": "CAG",
+     "name": null,
+     "lane": "Second desk strategy",
+     "strategy": "Second desk strategy",
+     "test": true,
+     "status": "open",
+     "qty": 63.0,
+     "entry_date": "Dec 3, 2026",
+     "entry_price": 14.57,
+     "current_price": 14.79,
+     "unrealized_pct": 1.51,
+     "unrealized_usd": 13.86,
+     "day_change_pct": null,
+     "realized_partial_usd": null,
+     "stop_pct": null,
+     "stop_price": null,
+     "exit_plan": "Time exit after 22 trading days",
+     "first_target_pct": null,
+     "hold": "22 trading days",
+     "planned_exit": "Jan 5, 2027",
      "signal": "Rules model signal (daily)",
      "entry_rule": "Next session open after the signal",
      "fear_gate": null
@@ -8780,9 +8970,9 @@
      "qty": 74.0,
      "entry_date": "Nov 17, 2026",
      "entry_price": 12.22,
-     "current_price": 12.37,
-     "unrealized_pct": 1.23,
-     "unrealized_usd": 11.1,
+     "current_price": 12.35,
+     "unrealized_pct": 1.06,
+     "unrealized_usd": 9.62,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -8830,9 +9020,9 @@
      "qty": 8.0,
      "entry_date": "Nov 17, 2026",
      "entry_price": 119.19,
-     "current_price": 120.24,
-     "unrealized_pct": 0.88,
-     "unrealized_usd": 8.4,
+     "current_price": 120.4158,
+     "unrealized_pct": 1.03,
+     "unrealized_usd": 9.81,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -8892,31 +9082,6 @@
      "hold": "22 trading days",
      "planned_exit": "Dec 15, 2026",
      "signal": "Rules model signal (daily)",
-     "entry_rule": "Next session open after the signal",
-     "fear_gate": null
-    },
-    {
-     "symbol": "CHRD",
-     "name": null,
-     "lane": "Lab 1W Cyan",
-     "strategy": "Lab 1W Cyan",
-     "test": true,
-     "status": "open",
-     "qty": 6.0,
-     "entry_date": "Oct 20, 2026",
-     "entry_price": 151.71,
-     "current_price": 128.805,
-     "unrealized_pct": -15.1,
-     "unrealized_usd": -137.43,
-     "day_change_pct": null,
-     "realized_partial_usd": null,
-     "stop_pct": null,
-     "stop_price": null,
-     "exit_plan": "Time exit after 126 trading days",
-     "first_target_pct": null,
-     "hold": "126 trading days",
-     "planned_exit": "Apr 21, 2027",
-     "signal": null,
      "entry_rule": "Next session open after the signal",
      "fear_gate": null
     },
@@ -9255,9 +9420,9 @@
      "qty": 9.0,
      "entry_date": "Oct 22, 2026",
      "entry_price": 101.79,
-     "current_price": 100.56,
-     "unrealized_pct": -1.21,
-     "unrealized_usd": -11.07,
+     "current_price": 100.7898,
+     "unrealized_pct": -0.98,
+     "unrealized_usd": -9.0,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -9955,9 +10120,9 @@
      "qty": 38.0,
      "entry_date": "Nov 19, 2026",
      "entry_price": 25.0,
-     "current_price": 25.41,
-     "unrealized_pct": 1.64,
-     "unrealized_usd": 15.58,
+     "current_price": 25.38,
+     "unrealized_pct": 1.52,
+     "unrealized_usd": 14.44,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -9980,9 +10145,9 @@
      "qty": 38.0,
      "entry_date": "Nov 19, 2026",
      "entry_price": 24.9963,
-     "current_price": 25.41,
-     "unrealized_pct": 1.66,
-     "unrealized_usd": 15.72,
+     "current_price": 25.38,
+     "unrealized_pct": 1.54,
+     "unrealized_usd": 14.58,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -10005,9 +10170,9 @@
      "qty": 9.0,
      "entry_date": "Oct 20, 2026",
      "entry_price": 93.21,
-     "current_price": 94.9717,
-     "unrealized_pct": 1.89,
-     "unrealized_usd": 15.86,
+     "current_price": 94.6985,
+     "unrealized_pct": 1.6,
+     "unrealized_usd": 13.4,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -10255,9 +10420,9 @@
      "qty": 5.0,
      "entry_date": "Oct 22, 2026",
      "entry_price": 149.08,
-     "current_price": 142.75,
-     "unrealized_pct": -4.25,
-     "unrealized_usd": -31.65,
+     "current_price": 142.3701,
+     "unrealized_pct": -4.5,
+     "unrealized_usd": -33.55,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -10330,9 +10495,9 @@
      "qty": 11.0,
      "entry_date": "Nov 10, 2026",
      "entry_price": 86.19,
-     "current_price": 87.69,
-     "unrealized_pct": 1.74,
-     "unrealized_usd": 16.5,
+     "current_price": 87.7,
+     "unrealized_pct": 1.75,
+     "unrealized_usd": 16.61,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -10430,9 +10595,9 @@
      "qty": 137.0,
      "entry_date": "Nov 24, 2026",
      "entry_price": 5.97,
-     "current_price": 8.9,
-     "unrealized_pct": 49.08,
-     "unrealized_usd": 401.41,
+     "current_price": 8.88,
+     "unrealized_pct": 48.74,
+     "unrealized_usd": 398.67,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -10455,9 +10620,9 @@
      "qty": 137.0,
      "entry_date": "Nov 24, 2026",
      "entry_price": 5.97,
-     "current_price": 8.9,
-     "unrealized_pct": 49.08,
-     "unrealized_usd": 401.41,
+     "current_price": 8.88,
+     "unrealized_pct": 48.74,
+     "unrealized_usd": 398.67,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -10896,31 +11061,6 @@
      "fear_gate": null
     },
     {
-     "symbol": "STRL",
-     "name": null,
-     "lane": "Library Hourly",
-     "strategy": "Library Hourly",
-     "test": true,
-     "status": "open",
-     "qty": 3.0,
-     "entry_date": "Nov 19, 2026",
-     "entry_price": 277.19,
-     "current_price": 325.18,
-     "unrealized_pct": 17.31,
-     "unrealized_usd": 143.97,
-     "day_change_pct": null,
-     "realized_partial_usd": null,
-     "stop_pct": null,
-     "stop_price": null,
-     "exit_plan": "Time exit after 60 trading days",
-     "first_target_pct": null,
-     "hold": "60 trading days",
-     "planned_exit": "Dec 3, 2026",
-     "signal": null,
-     "entry_rule": "Next session open after the signal",
-     "fear_gate": null
-    },
-    {
      "symbol": "SWKS",
      "name": null,
      "lane": "1W Cyan mid/large",
@@ -10930,9 +11070,9 @@
      "qty": 11.0,
      "entry_date": "Nov 2, 2026",
      "entry_price": 84.89,
-     "current_price": 81.78,
-     "unrealized_pct": -3.66,
-     "unrealized_usd": -34.21,
+     "current_price": 81.94,
+     "unrealized_pct": -3.48,
+     "unrealized_usd": -32.45,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -11321,31 +11461,6 @@
      "fear_gate": null
     },
     {
-     "symbol": "VRT",
-     "name": null,
-     "lane": "Library Hourly",
-     "strategy": "Library Hourly",
-     "test": true,
-     "status": "open",
-     "qty": 5.0,
-     "entry_date": "Nov 19, 2026",
-     "entry_price": 187.94,
-     "current_price": 206.11,
-     "unrealized_pct": 9.67,
-     "unrealized_usd": 90.85,
-     "day_change_pct": null,
-     "realized_partial_usd": null,
-     "stop_pct": null,
-     "stop_price": null,
-     "exit_plan": "Time exit after 60 trading days",
-     "first_target_pct": null,
-     "hold": "60 trading days",
-     "planned_exit": "Dec 3, 2026",
-     "signal": null,
-     "entry_rule": "Next session open after the signal",
-     "fear_gate": null
-    },
-    {
      "symbol": "VSTS",
      "name": null,
      "lane": "Breakout leaders small caps",
@@ -11455,9 +11570,9 @@
      "qty": 26.0,
      "entry_date": "Dec 2, 2026",
      "entry_price": 36.6027,
-     "current_price": 36.0801,
-     "unrealized_pct": -1.43,
-     "unrealized_usd": -13.59,
+     "current_price": 36.4984,
+     "unrealized_pct": -0.28,
+     "unrealized_usd": -2.71,
      "day_change_pct": null,
      "realized_partial_usd": null,
      "stop_pct": null,
@@ -11650,23 +11765,23 @@
     {
      "t": "2026-12-03",
      "label": "Dec 3",
-     "desk_pct": -7.48,
+     "desk_pct": -7.419,
      "spy_pct": -5.071
     }
    ],
    "account": {
-    "equity": 92519.64,
-    "cash": -21990.09,
+    "equity": 92580.86,
+    "cash": -20086.44,
     "start_equity": 100000.0,
-    "long_market_value": 114509.73,
-    "day_pl": -517.07,
-    "day_pl_pct": -0.555,
-    "total_pl": -7480.36,
-    "total_pl_pct": -7.48
+    "long_market_value": 112667.3,
+    "day_pl": -512.35,
+    "day_pl_pct": -0.55,
+    "total_pl": -7419.14,
+    "total_pl_pct": -7.419
    },
    "sizing": {
-    "slots_used": 123,
-    "committed_usd": 82525.0,
+    "slots_used": 121,
+    "committed_usd": 79844.0,
     "capacity_usd": 182000,
     "capacity_basis": "staged",
     "capacity_as_of": null,
@@ -12681,7 +12796,7 @@
     },
     {
      "lane": "Lab 1W Cyan",
-     "used": 17,
+     "used": 16,
      "queued": 0,
      "cap": null,
      "label": "Lab 1W Cyan",
@@ -12689,7 +12804,7 @@
      "test": true,
      "active": true,
      "budget_usd": null,
-     "committed_usd": 15029.0,
+     "committed_usd": 14119.0,
      "over_budget": false,
      "state_text": "budget pending",
      "feed_note": "on · waiting for live feed (first possible fire TBD)",
@@ -12834,7 +12949,7 @@
     },
     {
      "lane": "Library Hourly",
-     "used": 2,
+     "used": 0,
      "queued": 0,
      "cap": null,
      "label": "Library Hourly",
@@ -12842,7 +12957,7 @@
      "test": true,
      "active": true,
      "budget_usd": null,
-     "committed_usd": 1771.0,
+     "committed_usd": 0.0,
      "over_budget": false,
      "state_text": "budget pending",
      "feed_note": null,
@@ -13865,6 +13980,48 @@
      "closed_date": "2026-12-03",
      "realized_usd": -153.91,
      "realized_pct": -19.06
+    },
+    {
+     "symbol": "CHRD",
+     "lane": "Lab 1W Cyan",
+     "strategy": "Lab 1W Cyan",
+     "test": true,
+     "qty": 6.0,
+     "entry_price": 151.71,
+     "exit_price": 128.94,
+     "exit_kinds": [],
+     "entry_date": "2026-10-20",
+     "closed_date": "2026-12-03",
+     "realized_usd": -136.62,
+     "realized_pct": -15.01
+    },
+    {
+     "symbol": "STRL",
+     "lane": "Library Hourly",
+     "strategy": "Library Hourly",
+     "test": true,
+     "qty": 3.0,
+     "entry_price": 277.19,
+     "exit_price": 338.02,
+     "exit_kinds": [],
+     "entry_date": "2026-11-19",
+     "closed_date": "2026-12-03",
+     "realized_usd": 182.49,
+     "realized_pct": 21.95
+    },
+    {
+     "symbol": "VRT",
+     "lane": "Library Hourly",
+     "strategy": "Library Hourly",
+     "test": true,
+     "qty": 5.0,
+     "entry_price": 187.94,
+     "exit_price": 206.77,
+     "exit_kinds": [],
+     "entry_date": "2026-11-19",
+     "closed_date": "2026-12-03",
+     "realized_usd": 94.15,
+     "realized_pct": 10.02
     },
     {
      "symbol": "CAT",
@@ -15888,13 +16045,13 @@
      "lane": "Lab 1W Cyan",
      "strategy": "Lab 1W Cyan",
      "test": true,
-     "open": 17,
+     "open": 16,
      "queued": 0,
-     "closed": 11,
+     "closed": 12,
      "wins": 0,
-     "realized_usd": -1443.65,
-     "unrealized_usd": 607.78,
-     "avg_return_pct": -15.27,
+     "realized_usd": -1580.27,
+     "unrealized_usd": 742.92,
+     "avg_return_pct": -15.24,
      "win_rate_closed_pct": 0.0
     },
     {
@@ -15919,7 +16076,7 @@
      "closed": 2,
      "wins": 0,
      "realized_usd": -272.58,
-     "unrealized_usd": -43.48,
+     "unrealized_usd": -39.48,
      "avg_return_pct": -13.98,
      "win_rate_closed_pct": 0.0
     },
@@ -15932,7 +16089,7 @@
      "closed": 23,
      "wins": 8,
      "realized_usd": -744.31,
-     "unrealized_usd": 305.64,
+     "unrealized_usd": 305.57,
      "avg_return_pct": -3.93,
      "win_rate_closed_pct": 34.8
     },
@@ -15945,7 +16102,7 @@
      "closed": 1,
      "wins": 1,
      "realized_usd": 144.75,
-     "unrealized_usd": -75.19,
+     "unrealized_usd": -75.08,
      "avg_return_pct": 16.65,
      "win_rate_closed_pct": 100.0
     },
@@ -15958,7 +16115,7 @@
      "closed": 53,
      "wins": 14,
      "realized_usd": -3542.34,
-     "unrealized_usd": 814.7,
+     "unrealized_usd": 811.66,
      "avg_return_pct": -6.92,
      "win_rate_closed_pct": 26.4
     },
@@ -15966,12 +16123,12 @@
      "lane": "Second desk strategy",
      "strategy": "Second desk strategy",
      "test": true,
-     "open": 26,
+     "open": 27,
      "queued": 0,
      "closed": 4,
      "wins": 0,
      "realized_usd": -604.49,
-     "unrealized_usd": 789.2,
+     "unrealized_usd": 796.44,
      "avg_return_pct": -18.13,
      "win_rate_closed_pct": 0.0
     },
@@ -16145,19 +16302,6 @@
      "win_rate_closed_pct": null
     },
     {
-     "lane": "Library Hourly",
-     "strategy": "Library Hourly",
-     "test": true,
-     "open": 2,
-     "queued": 0,
-     "closed": 5,
-     "wins": 0,
-     "realized_usd": -709.23,
-     "unrealized_usd": 234.82,
-     "avg_return_pct": -15.37,
-     "win_rate_closed_pct": 0.0
-    },
-    {
      "lane": "1W Cyan mid/large",
      "strategy": "1W Cyan mid/large",
      "test": true,
@@ -16166,7 +16310,7 @@
      "closed": 1,
      "wins": 0,
      "realized_usd": -135.75,
-     "unrealized_usd": -34.21,
+     "unrealized_usd": -32.45,
      "avg_return_pct": -15.1,
      "win_rate_closed_pct": 0.0
     },
@@ -16192,9 +16336,22 @@
      "closed": 1,
      "wins": 0,
      "realized_usd": -146.67,
-     "unrealized_usd": -13.59,
+     "unrealized_usd": -2.71,
      "avg_return_pct": -15.02,
      "win_rate_closed_pct": 0.0
+    },
+    {
+     "lane": "Library Hourly",
+     "strategy": "Library Hourly",
+     "test": true,
+     "open": 0,
+     "queued": 0,
+     "closed": 7,
+     "wins": 2,
+     "realized_usd": -432.59,
+     "unrealized_usd": 0.0,
+     "avg_return_pct": -6.41,
+     "win_rate_closed_pct": 28.6
     },
     {
      "lane": "Library Reversal",
@@ -16524,9 +16681,9 @@
      },
      {
       "date": "2026-12-03",
-      "value_usd": 114509.73,
-      "equity_pct": 123.55,
-      "beta_iwm": 0.89,
+      "value_usd": 112667.3,
+      "equity_pct": 121.56,
+      "beta_iwm": 0.87,
       "return_on_cost_pct": 4.08,
       "iwm_since_start_pct": -0.803
      }
@@ -16536,7 +16693,7 @@
       "label": "1W Cyan mid/large",
       "lane": "1W Cyan mid/large",
       "holdings": 1,
-      "value_usd": 899.58
+      "value_usd": 901.34
      },
      {
       "label": "1W Green small",
@@ -16584,19 +16741,19 @@
       "label": "Lab 1D Green",
       "lane": "Lab 1D Green",
       "holdings": 13,
-      "value_usd": 11690.85
+      "value_usd": 11690.78
      },
      {
       "label": "Lab 1W Cyan",
       "lane": "Lab 1W Cyan",
-      "holdings": 17,
-      "value_usd": 15636.69
+      "holdings": 16,
+      "value_usd": 14861.57
      },
      {
       "label": "Lab rules daily",
       "lane": "Lab rules daily",
       "holdings": 30,
-      "value_usd": 27415.17
+      "value_usd": 27412.13
      },
      {
       "label": "Lab rules weekly",
@@ -16617,12 +16774,6 @@
       "value_usd": 1779.7
      },
      {
-      "label": "Library Hourly",
-      "lane": "Library Hourly",
-      "holdings": 2,
-      "value_usd": 2006.09
-     },
-     {
       "label": "Library Hourly Weekly",
       "lane": "Library Hourly Weekly",
       "holdings": 2,
@@ -16632,13 +16783,13 @@
       "label": "Library MACD",
       "lane": "Library MACD",
       "holdings": 1,
-      "value_usd": 796.0
+      "value_usd": 800.0
      },
      {
       "label": "Library Pairs",
       "lane": "Library Pairs",
       "holdings": 3,
-      "value_usd": 2463.65
+      "value_usd": 2463.76
      },
      {
       "label": "Library Turtle",
@@ -16650,13 +16801,13 @@
       "label": "Library VWAP",
       "lane": "Library VWAP",
       "holdings": 1,
-      "value_usd": 938.08
+      "value_usd": 948.96
      },
      {
       "label": "Second desk strategy",
       "lane": "Second desk strategy",
-      "holdings": 26,
-      "value_usd": 24561.25
+      "holdings": 27,
+      "value_usd": 25486.4
      },
      {
       "label": "Wiki Green mid/large steady coverage",
@@ -16677,19 +16828,19 @@
       "value_usd": 1164.46
      }
     ],
-    "holdings": 122,
-    "value_usd": 114509.73,
-    "equity_pct": 123.55,
-    "beta_iwm": 0.89,
+    "holdings": 120,
+    "value_usd": 112667.3,
+    "equity_pct": 121.56,
+    "beta_iwm": 0.87,
     "beta_coverage_pct": 100.0,
-    "iwm_equivalent_usd": 101913.66,
-    "pnl_usd": 4491.05,
+    "iwm_equivalent_usd": 98020.55,
+    "pnl_usd": 4412.25,
     "return_on_cost_pct": 4.08,
     "iwm_since_start_pct": -0.803,
     "as_of": "2026-12-03",
     "unavailable": null
    },
-   "generated_at": "Dec 3, 2026 at 4:22 PM ET",
+   "generated_at": "Dec 3, 2026 at 4:25 PM ET",
    "desk_version": "Test desk",
    "account_type": "separate paper account (simulated money)",
    "day_label": "Since the start",
@@ -16698,15 +16849,15 @@
    "track_record": {
     "period_start": "2026-10-12",
     "period_text": "Since Oct 12, 2026 (second desk start)",
-    "closed_trades": 146,
-    "wins": 31,
-    "win_rate_pct": 21.2,
-    "avg_hold_days": 16.7,
-    "avg_return_pct": -8.99,
-    "total_pl_usd": -7480.36,
-    "total_pl_pct": -7.48,
-    "realized_pl_usd": -11971.41,
-    "unrealized_pl_usd": 4491.05,
+    "closed_trades": 149,
+    "wins": 33,
+    "win_rate_pct": 22.1,
+    "avg_hold_days": 16.8,
+    "avg_return_pct": -8.69,
+    "total_pl_usd": -7419.14,
+    "total_pl_pct": -7.419,
+    "realized_pl_usd": -11831.39,
+    "unrealized_pl_usd": 4412.25,
     "max_drawdown": {
      "pct": -14.94,
      "usd": -15172.63,
@@ -16725,7 +16876,7 @@
      "win_rate_pct": 26.4,
      "avg_return_pct": -6.92,
      "avg_hold_days": 18.3,
-     "holdings_avg_unrealized_pct": 2.98,
+     "holdings_avg_unrealized_pct": 2.97,
      "small_sample": false,
      "research": null,
      "research_text": null,
@@ -16753,31 +16904,31 @@
      "test": true,
      "closed_trades": 4,
      "wins": 0,
-     "holdings": 26,
+     "holdings": 27,
      "win_rate_pct": 0.0,
      "avg_return_pct": -18.13,
      "avg_hold_days": 8.5,
-     "holdings_avg_unrealized_pct": 3.64,
+     "holdings_avg_unrealized_pct": 3.53,
      "small_sample": true,
      "research": null,
      "research_text": null,
-     "live_text": "Live so far: 4 closed trades, 0 winners, -18.13% average. 26 holdings open now.",
+     "live_text": "Live so far: 4 closed trades, 0 winners, -18.13% average. 27 holdings open now.",
      "caution": "Small sample: 4 closed trades so far."
     },
     {
      "strategy": "Lab 1W Cyan",
      "test": true,
-     "closed_trades": 11,
+     "closed_trades": 12,
      "wins": 0,
-     "holdings": 17,
+     "holdings": 16,
      "win_rate_pct": 0.0,
-     "avg_return_pct": -15.27,
-     "avg_hold_days": 14.1,
-     "holdings_avg_unrealized_pct": 4.07,
+     "avg_return_pct": -15.24,
+     "avg_hold_days": 16.6,
+     "holdings_avg_unrealized_pct": 5.25,
      "small_sample": false,
      "research": null,
      "research_text": null,
-     "live_text": "Live so far: 11 closed trades, 0 winners, -15.27% average. 17 holdings open now.",
+     "live_text": "Live so far: 12 closed trades, 0 winners, -15.24% average. 16 holdings open now.",
      "caution": null
     },
     {
@@ -16831,18 +16982,18 @@
     {
      "strategy": "Library Hourly",
      "test": true,
-     "closed_trades": 5,
-     "wins": 0,
-     "holdings": 2,
-     "win_rate_pct": 0.0,
-     "avg_return_pct": -15.37,
-     "avg_hold_days": 2.0,
-     "holdings_avg_unrealized_pct": 13.49,
+     "closed_trades": 7,
+     "wins": 2,
+     "holdings": 0,
+     "win_rate_pct": 28.6,
+     "avg_return_pct": -6.41,
+     "avg_hold_days": 5.4,
+     "holdings_avg_unrealized_pct": null,
      "small_sample": true,
      "research": null,
      "research_text": null,
-     "live_text": "Live so far: 5 closed trades, 0 winners, -15.37% average. 2 holdings open now.",
-     "caution": "Small sample: 5 closed trades so far."
+     "live_text": "Live so far: 7 closed trades, 2 winners, -6.41% average.",
+     "caution": "Small sample: 7 closed trades so far."
     },
     {
      "strategy": "Library Reversal",
@@ -16901,7 +17052,7 @@
      "win_rate_pct": 100.0,
      "avg_return_pct": 16.65,
      "avg_hold_days": 19.0,
-     "holdings_avg_unrealized_pct": -3.04,
+     "holdings_avg_unrealized_pct": -3.03,
      "small_sample": true,
      "research": null,
      "research_text": null,
@@ -16933,7 +17084,7 @@
      "win_rate_pct": 0.0,
      "avg_return_pct": -13.98,
      "avg_hold_days": 7.5,
-     "holdings_avg_unrealized_pct": -5.18,
+     "holdings_avg_unrealized_pct": -4.7,
      "small_sample": true,
      "research": null,
      "research_text": null,
@@ -16965,7 +17116,7 @@
      "win_rate_pct": 0.0,
      "avg_return_pct": -15.1,
      "avg_hold_days": 3.0,
-     "holdings_avg_unrealized_pct": -3.66,
+     "holdings_avg_unrealized_pct": -3.48,
      "small_sample": true,
      "research": null,
      "research_text": null,
@@ -17013,7 +17164,7 @@
      "win_rate_pct": 0.0,
      "avg_return_pct": -15.02,
      "avg_hold_days": 9.0,
-     "holdings_avg_unrealized_pct": -1.43,
+     "holdings_avg_unrealized_pct": -0.28,
      "small_sample": true,
      "research": null,
      "research_text": null,
@@ -17271,6 +17422,45 @@
      "hold_days": 16,
      "pnl_usd": -153.91,
      "pnl_pct": -19.06
+    },
+    {
+     "symbol": "CHRD",
+     "strategy": "Lab 1W Cyan",
+     "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
+     "test": true,
+     "entry_date": "Oct 20, 2026",
+     "entry_price": 151.71,
+     "exit_date": "Dec 3, 2026",
+     "exit_price": 128.94,
+     "hold_days": 44,
+     "pnl_usd": -136.62,
+     "pnl_pct": -15.01
+    },
+    {
+     "symbol": "STRL",
+     "strategy": "Library Hourly",
+     "why": "Second desk strategy: systematic signal",
+     "test": true,
+     "entry_date": "Nov 19, 2026",
+     "entry_price": 277.19,
+     "exit_date": "Dec 3, 2026",
+     "exit_price": 338.02,
+     "hold_days": 14,
+     "pnl_usd": 182.49,
+     "pnl_pct": 21.95
+    },
+    {
+     "symbol": "VRT",
+     "strategy": "Library Hourly",
+     "why": "Second desk strategy: systematic signal",
+     "test": true,
+     "entry_date": "Nov 19, 2026",
+     "entry_price": 187.94,
+     "exit_date": "Dec 3, 2026",
+     "exit_price": 206.77,
+     "hold_days": 14,
+     "pnl_usd": 94.15,
+     "pnl_pct": 10.02
     },
     {
      "symbol": "CAT",
@@ -19202,9 +19392,9 @@
       "strategy": "Second desk strategy",
       "why": "Second desk strategy: systematic signal",
       "test": true,
-      "value_usd": 1219.3,
-      "unrealized_usd": 401.41,
-      "unrealized_pct": 49.08
+      "value_usd": 1216.56,
+      "unrealized_usd": 398.67,
+      "unrealized_pct": 48.74
      },
      {
       "symbol": "OPTX",
@@ -19212,9 +19402,9 @@
       "strategy": "Second desk strategy",
       "why": "Second desk strategy: systematic signal",
       "test": true,
-      "value_usd": 1219.3,
-      "unrealized_usd": 401.41,
-      "unrealized_pct": 49.08
+      "value_usd": 1216.56,
+      "unrealized_usd": 398.67,
+      "unrealized_pct": 48.74
      },
      {
       "symbol": "ENR",
@@ -19252,9 +19442,9 @@
       "strategy": "Lab 1W Cyan",
       "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
       "test": true,
-      "value_usd": 1149.04,
-      "unrealized_usd": 215.18,
-      "unrealized_pct": 23.04
+      "value_usd": 1147.14,
+      "unrealized_usd": 213.28,
+      "unrealized_pct": 22.84
      },
      {
       "symbol": "ROIV",
@@ -19385,16 +19575,6 @@
       "value_usd": 1033.56,
       "unrealized_usd": 59.4,
       "unrealized_pct": 6.1
-     },
-     {
-      "symbol": "VRT",
-      "name": null,
-      "strategy": "Library Hourly",
-      "why": "Second desk strategy: systematic signal",
-      "test": true,
-      "value_usd": 1030.55,
-      "unrealized_usd": 90.85,
-      "unrealized_pct": 9.67
      },
      {
       "symbol": "VCTR",
@@ -19627,16 +19807,6 @@
       "unrealized_pct": 0.96
      },
      {
-      "symbol": "STRL",
-      "name": null,
-      "strategy": "Library Hourly",
-      "why": "Second desk strategy: systematic signal",
-      "test": true,
-      "value_usd": 975.54,
-      "unrealized_usd": 143.97,
-      "unrealized_pct": 17.31
-     },
-     {
       "symbol": "AMPH",
       "name": null,
       "strategy": "Breakout leaders small caps",
@@ -19657,26 +19827,6 @@
       "unrealized_pct": 5.93
      },
      {
-      "symbol": "KHC",
-      "name": null,
-      "strategy": "Lab rules daily",
-      "why": "Lab rules daily: one of the lab's tested daily trading rules",
-      "test": true,
-      "value_usd": 965.58,
-      "unrealized_usd": 15.58,
-      "unrealized_pct": 1.64
-     },
-     {
-      "symbol": "KHC",
-      "name": null,
-      "strategy": "Second desk strategy",
-      "why": "Second desk strategy: systematic signal",
-      "test": true,
-      "value_usd": 965.58,
-      "unrealized_usd": 15.72,
-      "unrealized_pct": 1.66
-     },
-     {
       "symbol": "CZR",
       "name": null,
       "strategy": "Second desk strategy",
@@ -19692,9 +19842,29 @@
       "strategy": "Library Pairs",
       "why": "Second desk strategy: systematic signal",
       "test": true,
-      "value_usd": 964.59,
-      "unrealized_usd": 16.5,
-      "unrealized_pct": 1.74
+      "value_usd": 964.7,
+      "unrealized_usd": 16.61,
+      "unrealized_pct": 1.75
+     },
+     {
+      "symbol": "KHC",
+      "name": null,
+      "strategy": "Lab rules daily",
+      "why": "Lab rules daily: one of the lab's tested daily trading rules",
+      "test": true,
+      "value_usd": 964.44,
+      "unrealized_usd": 14.44,
+      "unrealized_pct": 1.52
+     },
+     {
+      "symbol": "KHC",
+      "name": null,
+      "strategy": "Second desk strategy",
+      "why": "Second desk strategy: systematic signal",
+      "test": true,
+      "value_usd": 964.44,
+      "unrealized_usd": 14.58,
+      "unrealized_pct": 1.54
      },
      {
       "symbol": "CF",
@@ -19702,9 +19872,9 @@
       "strategy": "Lab 1D Green",
       "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
       "test": true,
-      "value_usd": 961.92,
-      "unrealized_usd": 8.4,
-      "unrealized_pct": 0.88
+      "value_usd": 963.33,
+      "unrealized_usd": 9.81,
+      "unrealized_pct": 1.03
      },
      {
       "symbol": "EPC",
@@ -19817,6 +19987,16 @@
       "unrealized_pct": -0.42
      },
      {
+      "symbol": "ZETA",
+      "name": null,
+      "strategy": "Library VWAP",
+      "why": "Second desk strategy: systematic signal",
+      "test": true,
+      "value_usd": 948.96,
+      "unrealized_usd": -2.71,
+      "unrealized_pct": -0.28
+     },
+     {
       "symbol": "MBC",
       "name": null,
       "strategy": "Lab rules daily",
@@ -19825,16 +20005,6 @@
       "value_usd": 945.2,
       "unrealized_usd": 27.41,
       "unrealized_pct": 2.99
-     },
-     {
-      "symbol": "ZETA",
-      "name": null,
-      "strategy": "Library VWAP",
-      "why": "Second desk strategy: systematic signal",
-      "test": true,
-      "value_usd": 938.08,
-      "unrealized_usd": -13.59,
-      "unrealized_pct": -1.43
      },
      {
       "symbol": "LFST",
@@ -19887,6 +20057,16 @@
       "unrealized_pct": -3.03
      },
      {
+      "symbol": "CAG",
+      "name": null,
+      "strategy": "Second desk strategy",
+      "why": "Second desk strategy: systematic signal",
+      "test": true,
+      "value_usd": 931.77,
+      "unrealized_usd": 13.86,
+      "unrealized_pct": 1.51
+     },
+     {
       "symbol": "REZI",
       "name": null,
       "strategy": "Lab rules daily",
@@ -19932,9 +20112,19 @@
       "strategy": "Lab 1D Green",
       "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
       "test": true,
-      "value_usd": 915.38,
-      "unrealized_usd": 11.1,
-      "unrealized_pct": 1.23
+      "value_usd": 913.9,
+      "unrealized_usd": 9.62,
+      "unrealized_pct": 1.06
+     },
+     {
+      "symbol": "ECPG",
+      "name": null,
+      "strategy": "Lab 1W Cyan",
+      "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
+      "test": true,
+      "value_usd": 907.11,
+      "unrealized_usd": -9.0,
+      "unrealized_pct": -0.98
      },
      {
       "symbol": "BJRI",
@@ -19947,24 +20137,14 @@
       "unrealized_pct": 2.99
      },
      {
-      "symbol": "ECPG",
-      "name": null,
-      "strategy": "Lab 1W Cyan",
-      "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
-      "test": true,
-      "value_usd": 905.04,
-      "unrealized_usd": -11.07,
-      "unrealized_pct": -1.21
-     },
-     {
       "symbol": "SWKS",
       "name": null,
       "strategy": "1W Cyan mid/large",
       "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
       "test": true,
-      "value_usd": 899.58,
-      "unrealized_usd": -34.21,
-      "unrealized_pct": -3.66
+      "value_usd": 901.34,
+      "unrealized_usd": -32.45,
+      "unrealized_pct": -3.48
      },
      {
       "symbol": "EOG",
@@ -20132,9 +20312,9 @@
       "strategy": "Lab 1W Cyan",
       "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
       "test": true,
-      "value_usd": 854.75,
-      "unrealized_usd": 15.86,
-      "unrealized_pct": 1.89
+      "value_usd": 852.29,
+      "unrealized_usd": 13.4,
+      "unrealized_pct": 1.6
      },
      {
       "symbol": "CAKE",
@@ -20262,9 +20442,9 @@
       "strategy": "Library MACD",
       "why": "Second desk strategy: systematic signal",
       "test": true,
-      "value_usd": 796.0,
-      "unrealized_usd": -43.48,
-      "unrealized_pct": -5.18
+      "value_usd": 800.0,
+      "unrealized_usd": -39.48,
+      "unrealized_pct": -4.7
      },
      {
       "symbol": "WRBY",
@@ -20297,16 +20477,6 @@
       "unrealized_pct": -15.34
      },
      {
-      "symbol": "CHRD",
-      "name": null,
-      "strategy": "Lab 1W Cyan",
-      "why": "This sleeve trades the pattern above live, with fixed rules and a fixed budget.",
-      "test": true,
-      "value_usd": 772.83,
-      "unrealized_usd": -137.43,
-      "unrealized_pct": -15.1
-     },
-     {
       "symbol": "DLX",
       "name": null,
       "strategy": "Second desk strategy",
@@ -20332,9 +20502,9 @@
       "strategy": "Lab rules daily",
       "why": "Lab rules daily: one of the lab's tested daily trading rules",
       "test": true,
-      "value_usd": 713.75,
-      "unrealized_usd": -31.65,
-      "unrealized_pct": -4.25
+      "value_usd": 711.85,
+      "unrealized_usd": -33.55,
+      "unrealized_pct": -4.5
      },
      {
       "symbol": "JPM",
@@ -20397,25 +20567,25 @@
       "unrealized_pct": -1.39
      }
     ],
-    "count": 122,
-    "total_value_usd": 114509.73,
+    "count": 120,
+    "total_value_usd": 112667.3,
     "source": "second desk paper account positions (marks)",
     "unavailable": null
    },
    "last_pass": {
     "stage": "live",
     "stage_text": "Trading (paper)",
-    "phase": "slot 09:35 +w_swing_heal",
+    "phase": "slot 16:01",
     "mode": "live-paper",
-    "at": "Dec 3, 2026 at 9:57 AM ET",
+    "at": "Dec 3, 2026 at 4:23 PM ET",
     "completed": true,
     "status": "attention",
-    "fires_offered": 935,
+    "fires_offered": 959,
     "orders_sent": 0,
     "passes_today": null,
     "ledger_verify": "ok",
     "ledger_chain_ok": true,
-    "ledger_records": 19278,
+    "ledger_records": 19477,
     "scheduler_exit": null,
     "empty_text": null,
     "ledger_note": null
