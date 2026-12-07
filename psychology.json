@@ -1,8 +1,8 @@
 {
  "schema": "grokbot-desk/psychology/1",
- "generated_at": "Dec 7, 2026 at 4:38 PM ET",
- "generated_at_iso": "2026-12-07T16:38:56-05:00",
- "as_of": "2026-12-07T21:38:56.641478+00:00",
+ "generated_at": "Dec 7, 2026 at 4:49 PM ET",
+ "generated_at_iso": "2026-12-07T16:49:40-05:00",
+ "as_of": "2026-12-07T21:49:41.436516+00:00",
  "engine": {
   "name": "Psychology Engine",
   "version": "0.4.1",
@@ -1243,7 +1243,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-07T21:38:56.641478+00:00"
+   "as_of": "2026-12-07T21:49:41.436516+00:00"
   },
   {
    "source": "wikimedia_company_attention",
@@ -1253,7 +1253,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-07T21:38:56.641478+00:00"
+   "as_of": "2026-12-07T21:49:41.436516+00:00"
   },
   {
    "source": "cboe_vvix",
@@ -1263,7 +1263,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-07T21:38:56.641478+00:00"
+   "as_of": "2026-12-07T21:49:41.436516+00:00"
   },
   {
    "source": "cboe_skew",
@@ -1273,7 +1273,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-07T21:38:56.641478+00:00"
+   "as_of": "2026-12-07T21:49:41.436516+00:00"
   }
  ],
  "decision": {
@@ -1330,32 +1330,32 @@
  "source_health": {
   "cboe_vix": {
    "status": "ok",
-   "checked_at": "2026-12-07T21:38:56.612002+00:00",
+   "checked_at": "2026-12-07T21:49:41.407746+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vix3m": {
    "status": "ok",
-   "checked_at": "2026-12-07T21:38:56.620181+00:00",
+   "checked_at": "2026-12-07T21:49:41.416982+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vvix": {
    "status": "ok",
-   "checked_at": "2026-12-07T21:38:56.629428+00:00",
+   "checked_at": "2026-12-07T21:49:41.423936+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_skew": {
    "status": "ok",
-   "checked_at": "2026-12-07T21:38:56.638925+00:00",
+   "checked_at": "2026-12-07T21:49:41.432830+00:00",
    "detail": "80 rows from desk cache"
   },
   "wikimedia_company_attention": {
    "status": "ok",
-   "checked_at": "2026-12-07T21:38:56.640098+00:00",
+   "checked_at": "2026-12-07T21:49:41.433182+00:00",
    "detail": "1 rows from desk cache"
   },
   "grok_x_stance": {
    "status": "error",
-   "checked_at": "2026-12-07T21:38:56.641252+00:00",
+   "checked_at": "2026-12-07T21:49:41.433779+00:00",
    "detail": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
   }
  },
