@@ -1,8 +1,8 @@
 {
  "schema": "grokbot-desk/psychology/1",
- "generated_at": "Dec 8, 2026 at 1:34 PM ET",
- "generated_at_iso": "2026-12-08T13:34:06-05:00",
- "as_of": "2026-12-08T18:34:06.616723+00:00",
+ "generated_at": "Dec 8, 2026 at 2:17 PM ET",
+ "generated_at_iso": "2026-12-08T14:17:51-05:00",
+ "as_of": "2026-12-08T19:17:56.420102+00:00",
  "engine": {
   "name": "Psychology Engine",
   "version": "0.4.1",
@@ -42,7 +42,7 @@
    "key": "uncertainty",
    "observed": true,
    "measures": {
-    "VVIX_index_points": 102.3
+    "VVIX_index_points": 102.08
    },
    "observations": 1,
    "families": 1,
@@ -51,7 +51,7 @@
     {
      "units": "VVIX_index_points",
      "population": "CBOE VVIX (volatility of VIX), daily close",
-     "value": 102.3
+     "value": 102.08
     }
    ]
   },
@@ -84,12 +84,12 @@
     {
      "units": "VIX_index_points",
      "population": "CBOE Volatility Index (S&P 500 30-day implied volatility), daily close",
-     "value": 21.83
+     "value": 21.78
     },
     {
      "units": "VIX3M_index_points",
      "population": "CBOE 3-Month Volatility Index, daily close",
-     "value": 22.95
+     "value": 22.89
     },
     {
      "units": "SKEW_index_points",
@@ -348,7 +348,7 @@
    ],
    [
     "2026-12-08",
-    21.83
+    21.78
    ]
   ],
   "vix3m": [
@@ -590,7 +590,7 @@
    ],
    [
     "2026-12-08",
-    22.95
+    22.89
    ]
   ],
   "vvix": [
@@ -832,7 +832,7 @@
    ],
    [
     "2026-12-08",
-    102.3
+    102.08
    ]
   ],
   "skew": [
@@ -1251,7 +1251,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T18:34:06.616723+00:00"
+   "as_of": "2026-12-08T19:17:56.420102+00:00"
   },
   {
    "source": "wikimedia_company_attention",
@@ -1261,7 +1261,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T18:34:06.616723+00:00"
+   "as_of": "2026-12-08T19:17:56.420102+00:00"
   },
   {
    "source": "cboe_vvix",
@@ -1271,7 +1271,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T18:34:06.616723+00:00"
+   "as_of": "2026-12-08T19:17:56.420102+00:00"
   },
   {
    "source": "cboe_skew",
@@ -1281,7 +1281,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T18:34:06.616723+00:00"
+   "as_of": "2026-12-08T19:17:56.420102+00:00"
   }
  ],
  "decision": {
@@ -1338,32 +1338,32 @@
  "source_health": {
   "cboe_vix": {
    "status": "ok",
-   "checked_at": "2026-12-08T18:34:06.589533+00:00",
+   "checked_at": "2026-12-08T19:17:56.297360+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vix3m": {
    "status": "ok",
-   "checked_at": "2026-12-08T18:34:06.597508+00:00",
+   "checked_at": "2026-12-08T19:17:56.343579+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vvix": {
    "status": "ok",
-   "checked_at": "2026-12-08T18:34:06.605307+00:00",
+   "checked_at": "2026-12-08T19:17:56.369894+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_skew": {
    "status": "ok",
-   "checked_at": "2026-12-08T18:34:06.614201+00:00",
+   "checked_at": "2026-12-08T19:17:56.392211+00:00",
    "detail": "80 rows from desk cache"
   },
   "wikimedia_company_attention": {
    "status": "ok",
-   "checked_at": "2026-12-08T18:34:06.615317+00:00",
+   "checked_at": "2026-12-08T19:17:56.392963+00:00",
    "detail": "3 rows from desk cache"
   },
   "grok_x_stance": {
    "status": "error",
-   "checked_at": "2026-12-08T18:34:06.615932+00:00",
+   "checked_at": "2026-12-08T19:17:56.407889+00:00",
    "detail": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
   }
  },
