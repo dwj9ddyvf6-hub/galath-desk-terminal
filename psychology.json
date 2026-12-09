@@ -1,8 +1,8 @@
 {
  "schema": "grokbot-desk/psychology/1",
- "generated_at": "Dec 8, 2026 at 7:05 PM ET",
- "generated_at_iso": "2026-12-08T19:05:23-05:00",
- "as_of": "2026-12-09T00:05:24.038830+00:00",
+ "generated_at": "Dec 9, 2026 at 6:32 AM ET",
+ "generated_at_iso": "2026-12-09T06:32:03-05:00",
+ "as_of": "2026-12-09T11:32:05.746867+00:00",
  "engine": {
   "name": "Psychology Engine",
   "version": "0.4.1",
@@ -10,7 +10,7 @@
   "mode": "research advisory only; no order interface; Tensor/the desk keep all timing authority",
   "validation": "70 shipped + 5 independent + 6 operational tests pass on this box; predictive validity NOT established"
  },
- "headline": "Stress reads normal: the VIX closed at 18.4 on 2026-12-02, below the 3-month VIX (20.3), so the curve is upward-sloping. Attention: Wikipedia page views for the desk's tracked companies are -1% over the last three days versus the three before.",
+ "headline": "Stress reads normal: the VIX closed at 18.4 on 2026-12-02, below the 3-month VIX (20.3), so the curve is upward-sloping. Attention: Wikipedia page views for the desk's tracked companies are +4% over the last three days versus the three before.",
  "dimensions": [
   {
    "key": "sentiment",
@@ -25,16 +25,16 @@
    "key": "attention",
    "observed": true,
    "measures": {
-    "article_daily_user_pageviews": 275157.0
+    "article_daily_user_pageviews": 290669.3333333333
    },
-   "observations": 2,
+   "observations": 3,
    "families": 1,
    "coverage": "single_family",
    "populations": [
     {
      "units": "article_daily_user_pageviews",
      "population": "English Wikipedia user page views, summed over the US-listed company articles the desk tracks (about 1,200)",
-     "value": 275157.0
+     "value": 290669.333
     }
    ]
   },
@@ -1169,6 +1169,10 @@
    [
     "2026-12-06",
     271740.0
+   ],
+   [
+    "2026-12-07",
+    321694.0
    ]
   ],
   "grok_stance": [
@@ -1227,7 +1231,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-09T00:05:24.038830+00:00"
+   "as_of": "2026-12-09T11:32:05.746867+00:00"
   },
   {
    "source": "wikimedia_company_attention",
@@ -1237,7 +1241,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-09T00:05:24.038830+00:00"
+   "as_of": "2026-12-09T11:32:05.746867+00:00"
   },
   {
    "source": "cboe_vvix",
@@ -1247,7 +1251,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-09T00:05:24.038830+00:00"
+   "as_of": "2026-12-09T11:32:05.746867+00:00"
   },
   {
    "source": "cboe_skew",
@@ -1257,7 +1261,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-09T00:05:24.038830+00:00"
+   "as_of": "2026-12-09T11:32:05.746867+00:00"
   }
  ],
  "decision": {
@@ -1280,7 +1284,7 @@
   {
    "name": "Wikipedia attention (tracked companies)",
    "status": "active",
-   "detail": "daily user page views summed over the desk's tracked US companies (WIKI_LIVE); 29 days",
+   "detail": "daily user page views summed over the desk's tracked US companies (WIKI_LIVE); 30 days",
    "dimension": "attention"
   },
   {
@@ -1309,37 +1313,37 @@
   }
  ],
  "sources_active": 3,
- "evidence_rows": 2,
+ "evidence_rows": 3,
  "excluded_rows": 442,
  "source_health": {
   "cboe_vix": {
    "status": "ok",
-   "checked_at": "2026-12-09T00:05:24.004135+00:00",
+   "checked_at": "2026-12-09T11:32:05.597766+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vix3m": {
    "status": "ok",
-   "checked_at": "2026-12-09T00:05:24.018103+00:00",
+   "checked_at": "2026-12-09T11:32:05.644345+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vvix": {
    "status": "ok",
-   "checked_at": "2026-12-09T00:05:24.028077+00:00",
+   "checked_at": "2026-12-09T11:32:05.675327+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_skew": {
    "status": "ok",
-   "checked_at": "2026-12-09T00:05:24.035969+00:00",
+   "checked_at": "2026-12-09T11:32:05.696040+00:00",
    "detail": "80 rows from desk cache"
   },
   "wikimedia_company_attention": {
    "status": "ok",
-   "checked_at": "2026-12-09T00:05:24.037572+00:00",
-   "detail": "3 rows from desk cache"
+   "checked_at": "2026-12-09T11:32:05.730057+00:00",
+   "detail": "4 rows from desk cache"
   },
   "grok_x_stance": {
    "status": "error",
-   "checked_at": "2026-12-09T00:05:24.038663+00:00",
+   "checked_at": "2026-12-09T11:32:05.738238+00:00",
    "detail": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
   }
  },
@@ -1348,7 +1352,7 @@
   "cboe_vix3m": "ok: 80 rows, last event 2026-12-03, ingest {\"inserted\": 0, \"duplicates\": 80}",
   "cboe_vvix": "ok: 80 rows, last event 2026-12-03, ingest {\"inserted\": 0, \"duplicates\": 80}",
   "cboe_skew": "ok: 80 rows, last event 2026-12-02, ingest {\"inserted\": 0, \"duplicates\": 80}",
-  "wikimedia_company_attention": "ok: 3 rows, last event 2026-12-06, ingest {\"inserted\": 0, \"duplicates\": 3}",
+  "wikimedia_company_attention": "ok: 4 rows, last event 2026-12-07, ingest {\"inserted\": 1, \"duplicates\": 3}",
   "grok_x_stance": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
  },
  "interpretation": [
