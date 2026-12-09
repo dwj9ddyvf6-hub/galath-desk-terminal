@@ -1,8 +1,8 @@
 {
  "schema": "grokbot-desk/psychology/1",
- "generated_at": "Dec 8, 2026 at 5:06 PM ET",
- "generated_at_iso": "2026-12-08T17:06:11-05:00",
- "as_of": "2026-12-08T22:06:12.448320+00:00",
+ "generated_at": "Dec 8, 2026 at 7:05 PM ET",
+ "generated_at_iso": "2026-12-08T19:05:23-05:00",
+ "as_of": "2026-12-09T00:05:24.038830+00:00",
  "engine": {
   "name": "Psychology Engine",
   "version": "0.4.1",
@@ -25,16 +25,16 @@
    "key": "attention",
    "observed": true,
    "measures": {
-    "article_daily_user_pageviews": 301557.00000000006
+    "article_daily_user_pageviews": 275157.0
    },
-   "observations": 3,
+   "observations": 2,
    "families": 1,
    "coverage": "single_family",
    "populations": [
     {
      "units": "article_daily_user_pageviews",
      "population": "English Wikipedia user page views, summed over the US-listed company articles the desk tracks (about 1,200)",
-     "value": 301557.0
+     "value": 275157.0
     }
    ]
   },
@@ -1227,7 +1227,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T22:06:12.448320+00:00"
+   "as_of": "2026-12-09T00:05:24.038830+00:00"
   },
   {
    "source": "wikimedia_company_attention",
@@ -1237,7 +1237,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T22:06:12.448320+00:00"
+   "as_of": "2026-12-09T00:05:24.038830+00:00"
   },
   {
    "source": "cboe_vvix",
@@ -1247,7 +1247,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T22:06:12.448320+00:00"
+   "as_of": "2026-12-09T00:05:24.038830+00:00"
   },
   {
    "source": "cboe_skew",
@@ -1257,7 +1257,7 @@
    "reason": "Need five ordered fresh-ended observations with gaps <=72h",
    "next_proxy": null,
    "method": "persistence and mean of last four first differences",
-   "as_of": "2026-12-08T22:06:12.448320+00:00"
+   "as_of": "2026-12-09T00:05:24.038830+00:00"
   }
  ],
  "decision": {
@@ -1309,37 +1309,37 @@
   }
  ],
  "sources_active": 3,
- "evidence_rows": 3,
- "excluded_rows": 441,
+ "evidence_rows": 2,
+ "excluded_rows": 442,
  "source_health": {
   "cboe_vix": {
    "status": "ok",
-   "checked_at": "2026-12-08T22:06:12.399532+00:00",
+   "checked_at": "2026-12-09T00:05:24.004135+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vix3m": {
    "status": "ok",
-   "checked_at": "2026-12-08T22:06:12.426233+00:00",
+   "checked_at": "2026-12-09T00:05:24.018103+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_vvix": {
    "status": "ok",
-   "checked_at": "2026-12-08T22:06:12.435545+00:00",
+   "checked_at": "2026-12-09T00:05:24.028077+00:00",
    "detail": "80 rows from desk cache"
   },
   "cboe_skew": {
    "status": "ok",
-   "checked_at": "2026-12-08T22:06:12.443543+00:00",
+   "checked_at": "2026-12-09T00:05:24.035969+00:00",
    "detail": "80 rows from desk cache"
   },
   "wikimedia_company_attention": {
    "status": "ok",
-   "checked_at": "2026-12-08T22:06:12.445562+00:00",
+   "checked_at": "2026-12-09T00:05:24.037572+00:00",
    "detail": "3 rows from desk cache"
   },
   "grok_x_stance": {
    "status": "error",
-   "checked_at": "2026-12-08T22:06:12.448064+00:00",
+   "checked_at": "2026-12-09T00:05:24.038663+00:00",
    "detail": "ingest failed: ValueError: revision collision: changed payload needs a new revision"
   }
  },
